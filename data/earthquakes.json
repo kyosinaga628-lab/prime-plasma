@@ -1,14 +1,54 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1795926566000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-11-29T04%3A29%3A25&endtime=2026-11-29T04%3A29%3A25&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
+    "generated": 1796014744000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-11-30T04%3A59%3A04&endtime=2026-11-30T04%3A59%3A04&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.8.4",
-    "count": 1763
+    "count": 1758
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "36 km WNW of Naha, Japan",
+        "time": 1795925831625,
+        "updated": 1795996414675,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue97",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ue97&format=geojson",
+        "felt": 2,
+        "cdi": 2.7,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 385,
+        "net": "us",
+        "code": "6000ue97",
+        "ids": ",us6000ue97,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 52,
+        "dmin": 0.967,
+        "rms": 0.85,
+        "gap": 73,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.0 - 36 km WNW of Naha, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.3433,
+          26.3381,
+          38.294
+        ]
+      },
+      "id": "us6000ue97"
+    },
     {
       "type": "Feature",
       "properties": {
@@ -1374,8 +1414,8 @@
       "properties": {
         "mag": 4.4,
         "place": "70 km S of Yudomari, Japan",
-        "time": 1794190338837,
-        "updated": 1794193862040,
+        "time": 1794190339097,
+        "updated": 1795932738040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tx0v",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000tx0v&format=geojson",
@@ -1392,9 +1432,9 @@
         "sources": ",us,",
         "types": ",origin,phase-data,",
         "nst": 39,
-        "dmin": 1.901,
-        "rms": 0.75,
-        "gap": 125,
+        "dmin": 1.895,
+        "rms": 0.81,
+        "gap": 133,
         "magType": "mb",
         "type": "earthquake",
         "title": "M 4.4 - 70 km S of Yudomari, Japan"
@@ -1402,9 +1442,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          130.3789,
-          29.603,
-          51.061
+          130.3892,
+          29.6081,
+          53.717
         ]
       },
       "id": "us7000tx0v"
@@ -4054,8 +4094,8 @@
       "properties": {
         "mag": 5.3,
         "place": "Bonin Islands, Japan region",
-        "time": 1792966456041,
-        "updated": 1794980260040,
+        "time": 1792966455971,
+        "updated": 1795990325040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u4we",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u4we&format=geojson",
@@ -4070,10 +4110,10 @@
         "code": "6000u4we",
         "ids": ",us6000u4we,",
         "sources": ",us,",
-        "types": ",origin,phase-data,",
+        "types": ",moment-tensor,origin,phase-data,",
         "nst": 128,
-        "dmin": 2.35,
-        "rms": 0.59,
+        "dmin": 2.349,
+        "rms": 0.61,
         "gap": 37,
         "magType": "mww",
         "type": "earthquake",
@@ -4082,9 +4122,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.6832,
-          27.8649,
-          484.121
+          139.682,
+          27.869,
+          483.104
         ]
       },
       "id": "us6000u4we"
@@ -8488,6 +8528,46 @@
         ]
       },
       "id": "us6000ty73"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "Mariana Islands region",
+        "time": 1790616881108,
+        "updated": 1795931833040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tzqy",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tzqy&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "6000tzqy",
+        "ids": ",us6000tzqy,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 39,
+        "dmin": 23.689,
+        "rms": 0.32,
+        "gap": 158,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - Mariana Islands region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.4564,
+          21.0331,
+          126.963
+        ]
+      },
+      "id": "us6000tzqy"
     },
     {
       "type": "Feature",
@@ -70248,286 +70328,6 @@
         ]
       },
       "id": "us6000rvi2"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.1,
-        "place": "41 km ENE of Hachinohe, Japan",
-        "time": 1764457417958,
-        "updated": 1772036318040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rvh8",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rvh8&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 259,
-        "net": "us",
-        "code": "6000rvh8",
-        "ids": ",us6000rvh8,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 20,
-        "dmin": 0.724,
-        "rms": 1.17,
-        "gap": 155,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.1 - 41 km ENE of Hachinohe, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          141.9801,
-          40.5884,
-          56.25
-        ]
-      },
-      "id": "us6000rvh8"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.4,
-        "place": "108 km E of Miyako, Japan",
-        "time": 1764452792434,
-        "updated": 1772036318040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ren4",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000ren4&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 298,
-        "net": "us",
-        "code": "7000ren4",
-        "ids": ",us7000ren4,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 54,
-        "dmin": 1.889,
-        "rms": 0.79,
-        "gap": 153,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.4 - 108 km E of Miyako, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          143.1895,
-          39.8246,
-          29.917
-        ]
-      },
-      "id": "us7000ren4"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.9,
-        "place": "111 km WNW of Basco, Philippines",
-        "time": 1764446515520,
-        "updated": 1772036318040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000remv",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000remv&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 369,
-        "net": "us",
-        "code": "7000remv",
-        "ids": ",us7000remv,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 74,
-        "dmin": 1.873,
-        "rms": 0.55,
-        "gap": 89,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.9 - 111 km WNW of Basco, Philippines"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.0281,
-          20.9359,
-          10
-        ]
-      },
-      "id": "us7000remv"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.4,
-        "place": "115 km WNW of Basco, Philippines",
-        "time": 1764444591242,
-        "updated": 1772036318040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rems",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rems&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 298,
-        "net": "us",
-        "code": "7000rems",
-        "ids": ",us7000rems,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 50,
-        "dmin": 1.903,
-        "rms": 0.6,
-        "gap": 89,
-        "magType": "mwr",
-        "type": "earthquake",
-        "title": "M 4.4 - 115 km WNW of Basco, Philippines"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          120.9745,
-          20.9082,
-          24.644
-        ]
-      },
-      "id": "us7000rems"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.2,
-        "place": "116 km S of Hengchun, Taiwan",
-        "time": 1764439431303,
-        "updated": 1772036318040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000remf",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000remf&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 271,
-        "net": "us",
-        "code": "7000remf",
-        "ids": ",us7000remf,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 32,
-        "dmin": 1.848,
-        "rms": 0.79,
-        "gap": 99,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.2 - 116 km S of Hengchun, Taiwan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          120.9326,
-          20.9654,
-          10
-        ]
-      },
-      "id": "us7000remf"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4,
-        "place": "4 km SSW of Motomiya, Japan",
-        "time": 1764418991262,
-        "updated": 1772036318040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rvgz",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rvgz&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 246,
-        "net": "us",
-        "code": "6000rvgz",
-        "ids": ",us6000rvgz,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 36,
-        "dmin": 1.969,
-        "rms": 0.71,
-        "gap": 134,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.0 - 4 km SSW of Motomiya, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          140.3752,
-          37.4761,
-          113.547
-        ]
-      },
-      "id": "us6000rvgz"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.5,
-        "place": "Mariana Islands region",
-        "time": 1764399435257,
-        "updated": 1772036317040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rekh",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rekh&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 312,
-        "net": "us",
-        "code": "7000rekh",
-        "ids": ",us7000rekh,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 171,
-        "dmin": 5.544,
-        "rms": 0.58,
-        "gap": 124,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.5 - Mariana Islands region"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          143.1209,
-          21.5934,
-          304.108
-        ]
-      },
-      "id": "us7000rekh"
     }
   ],
   "bbox": [
