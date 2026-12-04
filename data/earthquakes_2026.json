@@ -1,12 +1,12 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1796337858000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01T00%3A00%3A00&endtime=2026-12-03T22%3A44%3A18&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
+    "generated": 1796385491000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01T00%3A00%3A00&endtime=2026-12-04T11%3A58%3A11&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.8.4",
-    "count": 1546
+    "count": 1547
   },
   "features": [
     {
@@ -1012,10 +1012,10 @@
     {
       "type": "Feature",
       "properties": {
-        "mag": 5.2,
-        "place": "112 km SSE of Tateyama, Japan",
-        "time": 1795255745474,
-        "updated": 1795259856040,
+        "mag": 5.1,
+        "place": "105 km SSE of Tateyama, Japan",
+        "time": 1795255745846,
+        "updated": 1796370152040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucky",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ucky&format=geojson",
@@ -1025,25 +1025,25 @@
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 416,
+        "sig": 400,
         "net": "us",
         "code": "6000ucky",
         "ids": ",us6000ucky,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 37,
-        "dmin": 2.84,
-        "rms": 1.08,
+        "nst": 39,
+        "dmin": 2.848,
+        "rms": 0.67,
         "gap": 117,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 5.2 - 112 km SSE of Tateyama, Japan"
+        "title": "M 5.1 - 105 km SSE of Tateyama, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          140.2109,
-          34.0109,
+          140.2973,
+          34.1053,
           10
         ]
       },
@@ -1288,6 +1288,46 @@
         ]
       },
       "id": "us7000tyhr"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "185 km ESE of Hasaki, Japan",
+        "time": 1794694628384,
+        "updated": 1796359369040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uccm",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uccm&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "6000uccm",
+        "ids": ",us6000uccm,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 19,
+        "dmin": 3.932,
+        "rms": 0.7,
+        "gap": 153,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 185 km ESE of Hasaki, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.7868,
+          35.2512,
+          10
+        ]
+      },
+      "id": "us6000uccm"
     },
     {
       "type": "Feature",
