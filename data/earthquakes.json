@@ -1,12 +1,12 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1796532326000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-12-06T04%3A45%3A25&endtime=2026-12-06T04%3A45%3A25&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
+    "generated": 1796619849000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-12-07T05%3A04%3A09&endtime=2026-12-07T05%3A04%3A09&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.8.4",
-    "count": 1774
+    "count": 1770
   },
   "features": [
     {
@@ -1053,9 +1053,9 @@
       "type": "Feature",
       "properties": {
         "mag": 4.7,
-        "place": "52 km SW of Tyrma, Russia",
-        "time": 1795430360320,
-        "updated": 1796494912964,
+        "place": "49 km SW of Tyrma, Russia",
+        "time": 1795430359674,
+        "updated": 1796543075040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucy6",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ucy6&format=geojson",
@@ -1071,20 +1071,20 @@
         "ids": ",us6000ucy6,",
         "sources": ",us,",
         "types": ",dyfi,origin,phase-data,",
-        "nst": 54,
-        "dmin": 5.569,
-        "rms": 0.73,
+        "nst": 67,
+        "dmin": 5.34,
+        "rms": 0.71,
         "gap": 55,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.7 - 52 km SW of Tyrma, Russia"
+        "title": "M 4.7 - 49 km SW of Tyrma, Russia"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          131.5672,
-          49.7598,
-          14.86
+          131.5952,
+          49.7787,
+          9.949
         ]
       },
       "id": "us6000ucy6"
@@ -70808,166 +70808,6 @@
         ]
       },
       "id": "us6000rt43"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.5,
-        "place": "69 km E of Nichinan, Japan",
-        "time": 1765067501951,
-        "updated": 1772649733040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rt0a",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rt0a&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 312,
-        "net": "us",
-        "code": "6000rt0a",
-        "ids": ",us6000rt0a,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 47,
-        "dmin": 1.412,
-        "rms": 0.99,
-        "gap": 88,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.5 - 69 km E of Nichinan, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          132.103,
-          31.6052,
-          44.002
-        ]
-      },
-      "id": "us6000rt0a"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.9,
-        "place": "118 km E of Yamada, Japan",
-        "time": 1765066606480,
-        "updated": 1772649732040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rt07",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rt07&format=geojson",
-        "felt": 1,
-        "cdi": 2.2,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 370,
-        "net": "us",
-        "code": "6000rt07",
-        "ids": ",us6000rt07,",
-        "sources": ",us,",
-        "types": ",dyfi,origin,phase-data,",
-        "nst": 66,
-        "dmin": 2.134,
-        "rms": 0.92,
-        "gap": 131,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.9 - 118 km E of Yamada, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          143.3292,
-          39.5461,
-          31.708
-        ]
-      },
-      "id": "us6000rt07"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.1,
-        "place": "59 km SSW of Hualien City, Taiwan",
-        "time": 1765061281373,
-        "updated": 1772649725040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rszd",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rszd&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 259,
-        "net": "us",
-        "code": "6000rszd",
-        "ids": ",us6000rszd,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 30,
-        "dmin": 0.175,
-        "rms": 1.22,
-        "gap": 93,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.1 - 59 km SSW of Hualien City, Taiwan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.4769,
-          23.4513,
-          30.693
-        ]
-      },
-      "id": "us6000rszd"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.3,
-        "place": "31 km SE of Kushima, Japan",
-        "time": 1765008900330,
-        "updated": 1772649711040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rswa",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rswa&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 284,
-        "net": "us",
-        "code": "6000rswa",
-        "ids": ",us6000rswa,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 19,
-        "dmin": 0.897,
-        "rms": 0.72,
-        "gap": 233,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.3 - 31 km SE of Kushima, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          131.465,
-          31.2753,
-          52.787
-        ]
-      },
-      "id": "us6000rswa"
     }
   ],
   "bbox": [
