@@ -1,14 +1,54 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1796720225000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01T00%3A00%3A00&endtime=2026-12-08T08%3A57%3A05&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
+    "generated": 1796804829000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01T00%3A00%3A00&endtime=2026-12-09T08%3A27%3A08&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
     "title": "USGS Earthquakes",
     "status": 200,
-    "api": "2.8.4",
+    "api": "2.9.0",
     "count": 1555
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "54 km ENE of Noda, Japan",
+        "time": 1796762515230,
+        "updated": 1796764173040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh1z",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uh1z&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "us",
+        "code": "6000uh1z",
+        "ids": ",us6000uh1z,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 23,
+        "dmin": 1.167,
+        "rms": 0.6,
+        "gap": 205,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - 54 km ENE of Noda, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.4234,
+          40.2577,
+          46.632
+        ]
+      },
+      "id": "us6000uh1z"
+    },
     {
       "type": "Feature",
       "properties": {
@@ -2492,50 +2532,10 @@
     {
       "type": "Feature",
       "properties": {
-        "mag": 4,
-        "place": "Maug Islands region, Northern Mariana Islands",
-        "time": 1794181718098,
-        "updated": 1794960580040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tym2",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000tym2&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 246,
-        "net": "us",
-        "code": "7000tym2",
-        "ids": ",us7000tym2,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 13,
-        "dmin": 40.684,
-        "rms": 0.79,
-        "gap": 167,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.0 - Maug Islands region, Northern Mariana Islands"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.9626,
-          20.8272,
-          142.919
-        ]
-      },
-      "id": "us7000tym2"
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "mag": 4.4,
-        "place": "91 km ENE of Hasaki, Japan",
-        "time": 1794176740259,
-        "updated": 1794958650040,
+        "place": "89 km NE of Hasaki, Japan",
+        "time": 1794176744282,
+        "updated": 1796765880040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000twzl",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000twzl&format=geojson",
@@ -2551,20 +2551,20 @@
         "ids": ",us7000twzl,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 39,
-        "dmin": 2.829,
-        "rms": 0.73,
+        "nst": 40,
+        "dmin": 2.776,
+        "rms": 0.47,
         "gap": 142,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.4 - 91 km ENE of Hasaki, Japan"
+        "title": "M 4.4 - 89 km NE of Hasaki, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          141.6855,
-          36.18,
-          10
+          141.628,
+          36.2237,
+          35
         ]
       },
       "id": "us7000twzl"
@@ -2815,7 +2815,7 @@
         "mag": 5.5,
         "place": "10 km E of Shinshiro, Japan",
         "time": 1794067475901,
-        "updated": 1796325080699,
+        "updated": 1796755308032,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000twt0",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000twt0&format=geojson",
@@ -3932,10 +3932,10 @@
     {
       "type": "Feature",
       "properties": {
-        "mag": 4.9,
-        "place": "32 km SE of Jiufen, Taiwan",
-        "time": 1793521207612,
-        "updated": 1794552491250,
+        "mag": 4.7,
+        "place": "28 km SE of Jiufen, Taiwan",
+        "time": 1793521207582,
+        "updated": 1796802135040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tunq",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000tunq&format=geojson",
@@ -3945,26 +3945,26 @@
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 373,
+        "sig": 343,
         "net": "us",
         "code": "7000tunq",
         "ids": ",us7000tunq,",
         "sources": ",us,",
         "types": ",dyfi,origin,phase-data,",
         "nst": 64,
-        "dmin": 0.53,
-        "rms": 0.79,
+        "dmin": 0.501,
+        "rms": 0.84,
         "gap": 69,
-        "magType": "mb",
+        "magType": "mww",
         "type": "earthquake",
-        "title": "M 4.9 - 32 km SE of Jiufen, Taiwan"
+        "title": "M 4.7 - 28 km SE of Jiufen, Taiwan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          122.075,
-          24.8987,
-          123.592
+          122.0497,
+          24.929,
+          122.14
         ]
       },
       "id": "us7000tunq"
