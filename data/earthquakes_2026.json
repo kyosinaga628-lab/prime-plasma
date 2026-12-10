@@ -1,12 +1,12 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1796804829000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01T00%3A00%3A00&endtime=2026-12-09T08%3A27%3A08&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
+    "generated": 1796903861000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01T00%3A00%3A00&endtime=2026-12-10T11%3A57%3A40&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
-    "count": 1555
+    "count": 1557
   },
   "features": [
     {
@@ -972,6 +972,46 @@
     {
       "type": "Feature",
       "properties": {
+        "mag": 4,
+        "place": "154 km SW of Severo-Kuril’sk, Russia",
+        "time": 1795616253488,
+        "updated": 1796853508040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf2m",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uf2m&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 246,
+        "net": "us",
+        "code": "6000uf2m",
+        "ids": ",us6000uf2m,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 33,
+        "dmin": 3.933,
+        "rms": 0.69,
+        "gap": 172,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.0 - 154 km SW of Severo-Kuril’sk, Russia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          154.5791,
+          49.6989,
+          125.928
+        ]
+      },
+      "id": "us6000uf2m"
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "mag": 4.3,
         "place": "18 km SSW of Yonakuni, Japan",
         "time": 1795601925642,
@@ -1648,6 +1688,46 @@
         ]
       },
       "id": "us6000uccm"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "Volcano Islands, Japan region",
+        "time": 1794673836334,
+        "updated": 1796839361040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uccj",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uccj&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "6000uccj",
+        "ids": ",us6000uccj,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 20,
+        "dmin": 3.902,
+        "rms": 0.32,
+        "gap": 155,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - Volcano Islands, Japan region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.8245,
+          23.9974,
+          10
+        ]
+      },
+      "id": "us6000uccj"
     },
     {
       "type": "Feature",
@@ -2734,8 +2814,8 @@
       "properties": {
         "mag": 4.4,
         "place": "264 km SSW of Severo-Kuril’sk, Russia",
-        "time": 1794105435709,
-        "updated": 1796165681040,
+        "time": 1794105436011,
+        "updated": 1796863969040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyla",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000tyla&format=geojson",
@@ -2751,10 +2831,10 @@
         "ids": ",us7000tyla,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 12,
-        "dmin": 4.99,
-        "rms": 1.17,
-        "gap": 197,
+        "nst": 15,
+        "dmin": 4.989,
+        "rms": 0.8,
+        "gap": 185,
         "magType": "mb",
         "type": "earthquake",
         "title": "M 4.4 - 264 km SSW of Severo-Kuril’sk, Russia"
@@ -2762,9 +2842,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          154.3475,
-          48.5975,
-          47.946
+          154.3825,
+          48.5883,
+          53.909
         ]
       },
       "id": "us7000tyla"
@@ -2813,15 +2893,15 @@
       "type": "Feature",
       "properties": {
         "mag": 5.5,
-        "place": "10 km E of Shinshiro, Japan",
-        "time": 1794067475901,
-        "updated": 1796755308032,
+        "place": "7 km E of Shinshiro, Japan",
+        "time": 1794067475609,
+        "updated": 1796827946107,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000twt0",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000twt0&format=geojson",
         "felt": 77,
         "cdi": 5.6,
-        "mmi": 6.307,
+        "mmi": 6.313,
         "alert": "green",
         "status": "reviewed",
         "tsunami": 0,
@@ -2832,19 +2912,19 @@
         "sources": ",us,",
         "types": ",dyfi,ground-failure,impact-text,losspager,moment-tensor,origin,phase-data,shakemap,",
         "nst": 256,
-        "dmin": 0.653,
-        "rms": 0.63,
+        "dmin": 0.634,
+        "rms": 0.61,
         "gap": 31,
         "magType": "mww",
         "type": "earthquake",
-        "title": "M 5.5 - 10 km E of Shinshiro, Japan"
+        "title": "M 5.5 - 7 km E of Shinshiro, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          137.6103,
-          34.902,
-          42.904
+          137.5811,
+          34.9042,
+          40.315
         ]
       },
       "id": "us7000twt0"
@@ -8093,15 +8173,15 @@
       "type": "Feature",
       "properties": {
         "mag": 5.8,
-        "place": "275 km SSW of Severo-Kuril’sk, Russia",
-        "time": 1791305301856,
-        "updated": 1796067866546,
+        "place": "262 km SSW of Severo-Kuril’sk, Russia",
+        "time": 1791305302323,
+        "updated": 1796827099478,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u0hy",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u0hy&format=geojson",
         "felt": null,
         "cdi": null,
-        "mmi": 3.608,
+        "mmi": 3.706,
         "alert": "green",
         "status": "reviewed",
         "tsunami": 0,
@@ -8112,18 +8192,18 @@
         "sources": ",usauto,us,",
         "types": ",internal-moment-tensor,losspager,moment-tensor,origin,phase-data,shakemap,",
         "nst": 318,
-        "dmin": 5.105,
-        "rms": 0.51,
+        "dmin": 4.985,
+        "rms": 0.67,
         "gap": 24,
         "magType": "mww",
         "type": "earthquake",
-        "title": "M 5.8 - 275 km SSW of Severo-Kuril’sk, Russia"
+        "title": "M 5.8 - 262 km SSW of Severo-Kuril’sk, Russia"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          154.8289,
-          48.3446,
+          154.9103,
+          48.4528,
           29
         ]
       },
@@ -10335,7 +10415,7 @@
         "mag": 5,
         "place": "Mariana Islands region",
         "time": 1790168511754,
-        "updated": 1796217116039,
+        "updated": 1796821920974,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tx38",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tx38&format=geojson",
@@ -20935,11 +21015,11 @@
         "mag": 6.8,
         "place": "The 2026 Kumamoto Region, Japan Earthquake",
         "time": 1785223634658,
-        "updated": 1796095927707,
+        "updated": 1796870443857,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tgb9",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tgb9&format=geojson",
-        "felt": 104,
+        "felt": 105,
         "cdi": 8.7,
         "mmi": 9.231,
         "alert": "red",
