@@ -1,14 +1,94 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1796992969000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-12-11T12%3A42%3A48&endtime=2026-12-11T12%3A42%3A48&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
+    "generated": 1797080014000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-12-12T12%3A53%3A33&endtime=2026-12-12T12%3A53%3A33&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
-    "count": 1726
+    "count": 1706
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "104 km E of Tomioka, Japan",
+        "time": 1797004409259,
+        "updated": 1797007327040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ly",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5ly&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 385,
+        "net": "us",
+        "code": "7000u5ly",
+        "ids": ",us7000u5ly,",
+        "sources": ",us,",
+        "types": ",moment-tensor,origin,phase-data,",
+        "nst": 80,
+        "dmin": 3.262,
+        "rms": 0.59,
+        "gap": 89,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.0 - 104 km E of Tomioka, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.1856,
+          37.2411,
+          29.626
+        ]
+      },
+      "id": "us7000u5ly"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "77 km ENE of Mutsu, Japan",
+        "time": 1796993902665,
+        "updated": 1797032268497,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ld",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5ld&format=geojson",
+        "felt": 1,
+        "cdi": 3.4,
+        "mmi": 3.868,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 385,
+        "net": "us",
+        "code": "7000u5ld",
+        "ids": ",us7000u5ld,aka2026ymjoxf,",
+        "sources": ",us,ak,",
+        "types": ",dyfi,origin,phase-data,shakemap,",
+        "nst": 91,
+        "dmin": 0.936,
+        "rms": 0.83,
+        "gap": 104,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.0 - 77 km ENE of Mutsu, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.998,
+          41.6642,
+          88.951
+        ]
+      },
+      "id": "us7000u5ld"
+    },
     {
       "type": "Feature",
       "properties": {
@@ -973,9 +1053,9 @@
       "type": "Feature",
       "properties": {
         "mag": 4.2,
-        "place": "216 km NNW of Kuril’sk, Russia",
-        "time": 1795835308526,
-        "updated": 1795836143040,
+        "place": "225 km NNW of Kuril’sk, Russia",
+        "time": 1795835308398,
+        "updated": 1797041814040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1p",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ue1p&format=geojson",
@@ -991,20 +1071,20 @@
         "ids": ",us6000ue1p,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 53,
-        "dmin": 2.845,
-        "rms": 1.01,
+        "nst": 64,
+        "dmin": 2.67,
+        "rms": 0.61,
         "gap": 132,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.2 - 216 km NNW of Kuril’sk, Russia"
+        "title": "M 4.2 - 225 km NNW of Kuril’sk, Russia"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          146.9156,
-          47.0585,
-          357.811
+          146.6589,
+          47.0665,
+          358.888
         ]
       },
       "id": "us6000ue1p"
@@ -68168,886 +68248,6 @@
         ]
       },
       "id": "us7000rmyr"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.1,
-        "place": "113 km S of Honchō, Japan",
-        "time": 1765542268330,
-        "updated": 1773181128040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rmyp",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rmyp&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 259,
-        "net": "us",
-        "code": "7000rmyp",
-        "ids": ",us7000rmyp,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 73,
-        "dmin": 0.925,
-        "rms": 0.56,
-        "gap": 130,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.1 - 113 km S of Honchō, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          142.9076,
-          41.1082,
-          57.545
-        ]
-      },
-      "id": "us7000rmyp"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.2,
-        "place": "97 km SSW of Urakawa, Japan",
-        "time": 1765539956045,
-        "updated": 1773181128040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rmyy",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rmyy&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 271,
-        "net": "us",
-        "code": "7000rmyy",
-        "ids": ",us7000rmyy,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 20,
-        "dmin": 0.867,
-        "rms": 0.79,
-        "gap": 182,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.2 - 97 km SSW of Urakawa, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          142.4867,
-          41.3078,
-          47.618
-        ]
-      },
-      "id": "us7000rmyy"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.3,
-        "place": "120 km S of Honchō, Japan",
-        "time": 1765534475463,
-        "updated": 1773181128040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rmyt",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rmyt&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 284,
-        "net": "us",
-        "code": "7000rmyt",
-        "ids": ",us7000rmyt,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 52,
-        "dmin": 0.998,
-        "rms": 0.55,
-        "gap": 131,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.3 - 120 km S of Honchō, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          142.8684,
-          41.04,
-          44.744
-        ]
-      },
-      "id": "us7000rmyt"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.8,
-        "place": "6 km WSW of Tsukuba, Japan",
-        "time": 1765533920466,
-        "updated": 1773181118040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rue0",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rue0&format=geojson",
-        "felt": 60,
-        "cdi": 4.3,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 380,
-        "net": "us",
-        "code": "6000rue0",
-        "ids": ",us6000rue0,",
-        "sources": ",us,",
-        "types": ",dyfi,moment-tensor,origin,phase-data,",
-        "nst": 215,
-        "dmin": 1.523,
-        "rms": 0.71,
-        "gap": 120,
-        "magType": "mww",
-        "type": "earthquake",
-        "title": "M 4.8 - 6 km WSW of Tsukuba, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          140.0399,
-          36.1736,
-          62.92
-        ]
-      },
-      "id": "us6000rue0"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.6,
-        "place": "106 km E of Yokohama, Japan",
-        "time": 1765526143106,
-        "updated": 1773181118040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rudq",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rudq&format=geojson",
-        "felt": 0,
-        "cdi": 1,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 326,
-        "net": "us",
-        "code": "6000rudq",
-        "ids": ",us6000rudq,",
-        "sources": ",us,",
-        "types": ",dyfi,origin,phase-data,",
-        "nst": 47,
-        "dmin": 0.99,
-        "rms": 0.8,
-        "gap": 141,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.6 - 106 km E of Yokohama, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          142.516,
-          41.1488,
-          60.68
-        ]
-      },
-      "id": "us6000rudq"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.2,
-        "place": "116 km S of Honchō, Japan",
-        "time": 1765523112392,
-        "updated": 1773181128040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rmyq",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rmyq&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 271,
-        "net": "us",
-        "code": "7000rmyq",
-        "ids": ",us7000rmyq,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 27,
-        "dmin": 0.955,
-        "rms": 0.79,
-        "gap": 137,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.2 - 116 km S of Honchō, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          142.8917,
-          41.0802,
-          54.877
-        ]
-      },
-      "id": "us7000rmyq"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.2,
-        "place": "118 km ENE of Hachinohe, Japan",
-        "time": 1765516918304,
-        "updated": 1773181127040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rmxy",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rmxy&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 271,
-        "net": "us",
-        "code": "7000rmxy",
-        "ids": ",us7000rmxy,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 22,
-        "dmin": 1.072,
-        "rms": 1.03,
-        "gap": 114,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.2 - 118 km ENE of Hachinohe, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          142.7521,
-          40.9861,
-          42.016
-        ]
-      },
-      "id": "us7000rmxy"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.6,
-        "place": "126 km NE of Kuji, Japan",
-        "time": 1765515502803,
-        "updated": 1773181118040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rud7",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rud7&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 326,
-        "net": "us",
-        "code": "6000rud7",
-        "ids": ",us6000rud7,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 43,
-        "dmin": 1.178,
-        "rms": 1.15,
-        "gap": 134,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.6 - 126 km NE of Kuji, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          142.9824,
-          40.8435,
-          35
-        ]
-      },
-      "id": "us6000rud7"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.7,
-        "place": "131 km S of Honchō, Japan",
-        "time": 1765509972443,
-        "updated": 1773181127040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rmxs",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rmxs&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 340,
-        "net": "us",
-        "code": "7000rmxs",
-        "ids": ",us7000rmxs,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 43,
-        "dmin": 1.076,
-        "rms": 0.91,
-        "gap": 134,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.7 - 131 km S of Honchō, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          143.0009,
-          40.944,
-          38.881
-        ]
-      },
-      "id": "us7000rmxs"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 5.3,
-        "place": "125 km S of Honchō, Japan",
-        "time": 1765509699359,
-        "updated": 1773181117040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rucc",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rucc&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": 3.482,
-        "alert": "green",
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 432,
-        "net": "us",
-        "code": "6000rucc",
-        "ids": ",us6000rucc,",
-        "sources": ",us,",
-        "types": ",losspager,origin,phase-data,shakemap,",
-        "nst": 92,
-        "dmin": 1.03,
-        "rms": 0.92,
-        "gap": 110,
-        "magType": "mww",
-        "type": "earthquake",
-        "title": "M 5.3 - 125 km S of Honchō, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          142.937,
-          40.997,
-          32.637
-        ]
-      },
-      "id": "us6000rucc"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.6,
-        "place": "126 km NE of Kuji, Japan",
-        "time": 1765508795563,
-        "updated": 1773181127040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rmyb",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rmyb&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 326,
-        "net": "us",
-        "code": "7000rmyb",
-        "ids": ",us7000rmyb,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 50,
-        "dmin": 1.086,
-        "rms": 0.69,
-        "gap": 128,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.6 - 126 km NE of Kuji, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          142.877,
-          40.9483,
-          35
-        ]
-      },
-      "id": "us7000rmyb"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.6,
-        "place": "Volcano Islands, Japan region",
-        "time": 1765508001985,
-        "updated": 1773181127040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rmy9",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rmy9&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 326,
-        "net": "us",
-        "code": "7000rmy9",
-        "ids": ",us7000rmy9,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 33,
-        "dmin": 4.426,
-        "rms": 0.6,
-        "gap": 99,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.6 - Volcano Islands, Japan region"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          143.7755,
-          22.8936,
-          40.888
-        ]
-      },
-      "id": "us7000rmy9"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 6.7,
-        "place": "117 km NE of Kuji, Japan",
-        "time": 1765507452841,
-        "updated": 1773181117040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ruc4",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ruc4&format=geojson",
-        "felt": 21,
-        "cdi": 5,
-        "mmi": 4.761,
-        "alert": "green",
-        "status": "reviewed",
-        "tsunami": 1,
-        "sig": 701,
-        "net": "us",
-        "code": "6000ruc4",
-        "ids": ",at00t74y9q,pt25346000,us6000ruc4,usauto6000ruc4,",
-        "sources": ",at,pt,us,usauto,",
-        "types": ",dyfi,ground-failure,impact-link,impact-text,internal-moment-tensor,internal-origin,losspager,moment-tensor,origin,phase-data,shakemap,",
-        "nst": 119,
-        "dmin": 1.153,
-        "rms": 0.8,
-        "gap": 39,
-        "magType": "mww",
-        "type": "earthquake",
-        "title": "M 6.7 - 117 km NE of Kuji, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          142.8131,
-          40.8899,
-          19
-        ]
-      },
-      "id": "us6000ruc4"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.1,
-        "place": "171 km E of Noda, Japan",
-        "time": 1765500374125,
-        "updated": 1773181127040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rmxt",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rmxt&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 259,
-        "net": "us",
-        "code": "7000rmxt",
-        "ids": ",us7000rmxt,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 12,
-        "dmin": 1.715,
-        "rms": 0.63,
-        "gap": 149,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.1 - 171 km E of Noda, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          143.8063,
-          40.3695,
-          10
-        ]
-      },
-      "id": "us7000rmxt"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.1,
-        "place": "133 km ENE of Kuji, Japan",
-        "time": 1765497261455,
-        "updated": 1773181127040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rmvp",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rmvp&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 259,
-        "net": "us",
-        "code": "7000rmvp",
-        "ids": ",us7000rmvp,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 20,
-        "dmin": 1.18,
-        "rms": 0.99,
-        "gap": 153,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.1 - 133 km ENE of Kuji, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          143.0935,
-          40.8351,
-          35.339
-        ]
-      },
-      "id": "us7000rmvp"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 5,
-        "place": "111 km S of Honchō, Japan",
-        "time": 1765490959485,
-        "updated": 1773181117040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ru9z",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ru9z&format=geojson",
-        "felt": 1,
-        "cdi": 2.7,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 385,
-        "net": "us",
-        "code": "6000ru9z",
-        "ids": ",us6000ru9z,usauto6000ru9z,",
-        "sources": ",us,usauto,",
-        "types": ",dyfi,internal-moment-tensor,moment-tensor,origin,phase-data,",
-        "nst": 73,
-        "dmin": 0.925,
-        "rms": 0.87,
-        "gap": 132,
-        "magType": "mww",
-        "type": "earthquake",
-        "title": "M 5.0 - 111 km S of Honchō, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          142.8124,
-          41.1264,
-          28.976
-        ]
-      },
-      "id": "us6000ru9z"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.3,
-        "place": "125 km S of Honchō, Japan",
-        "time": 1765489194374,
-        "updated": 1773181117040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ru9s",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ru9s&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 284,
-        "net": "us",
-        "code": "6000ru9s",
-        "ids": ",us6000ru9s,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 27,
-        "dmin": 1.019,
-        "rms": 0.55,
-        "gap": 189,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.3 - 125 km S of Honchō, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          143.0109,
-          41.0014,
-          47.677
-        ]
-      },
-      "id": "us6000ru9s"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.8,
-        "place": "98 km SSW of Honchō, Japan",
-        "time": 1765476665710,
-        "updated": 1773181117040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ru7q",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ru7q&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 354,
-        "net": "us",
-        "code": "6000ru7q",
-        "ids": ",us6000ru7q,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 66,
-        "dmin": 0.84,
-        "rms": 0.55,
-        "gap": 134,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.8 - 98 km SSW of Honchō, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          142.6321,
-          41.2718,
-          43.073
-        ]
-      },
-      "id": "us6000ru7q"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.4,
-        "place": "87 km S of Honchō, Japan",
-        "time": 1765472660169,
-        "updated": 1773181117040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ru7c",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ru7c&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 298,
-        "net": "us",
-        "code": "6000ru7c",
-        "ids": ",us6000ru7c,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 50,
-        "dmin": 0.689,
-        "rms": 0.7,
-        "gap": 142,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.4 - 87 km S of Honchō, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          142.9552,
-          41.3422,
-          49.785
-        ]
-      },
-      "id": "us6000ru7c"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.3,
-        "place": "17 km E of Yujing, Taiwan",
-        "time": 1765466380915,
-        "updated": 1773181116040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ru4u",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ru4u&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 284,
-        "net": "us",
-        "code": "6000ru4u",
-        "ids": ",us6000ru4u,",
-        "sources": ",us,",
-        "types": ",moment-tensor,origin,phase-data,",
-        "nst": 42,
-        "dmin": 0.179,
-        "rms": 0.82,
-        "gap": 57,
-        "magType": "mwr",
-        "type": "earthquake",
-        "title": "M 4.3 - 17 km E of Yujing, Taiwan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          120.6357,
-          23.1211,
-          11.516
-        ]
-      },
-      "id": "us6000ru4u"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.5,
-        "place": "7 km E of Yujing, Taiwan",
-        "time": 1765464541231,
-        "updated": 1773181116040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ru4q",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ru4q&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 312,
-        "net": "us",
-        "code": "6000ru4q",
-        "ids": ",us6000ru4q,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 29,
-        "dmin": 0.183,
-        "rms": 1.2,
-        "gap": 58,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.5 - 7 km E of Yujing, Taiwan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          120.5369,
-          23.1373,
-          7.035
-        ]
-      },
-      "id": "us6000ru4q"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.4,
-        "place": "Kuril Islands",
-        "time": 1765464538562,
-        "updated": 1773181116040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ru4r",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ru4r&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 298,
-        "net": "us",
-        "code": "6000ru4r",
-        "ids": ",us6000ru4r,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 53,
-        "dmin": 6.324,
-        "rms": 1.02,
-        "gap": 134,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.4 - Kuril Islands"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          152.4835,
-          47.7371,
-          138.606
-        ]
-      },
-      "id": "us6000ru4r"
     }
   ],
   "bbox": [
