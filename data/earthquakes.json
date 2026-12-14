@@ -1,21 +1,141 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797158558000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-12-13T10%3A42%3A37&endtime=2026-12-13T10%3A42%3A37&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
+    "generated": 1797247638000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-12-14T11%3A27%3A18&endtime=2026-12-14T11%3A27%3A18&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
-    "count": 1707
+    "count": 1702
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "211 km SSE of Tateyama, Japan",
+        "time": 1797238597070,
+        "updated": 1797241167040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63r",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u63r&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 354,
+        "net": "us",
+        "code": "7000u63r",
+        "ids": ",us7000u63r,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 101,
+        "dmin": 3.712,
+        "rms": 0.86,
+        "gap": 74,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.8 - 211 km SSE of Tateyama, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.8369,
+          33.2576,
+          52.915
+        ]
+      },
+      "id": "us7000u63r"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "98 km NW of Amagi, Japan",
+        "time": 1797231712067,
+        "updated": 1797236720040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63h",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u63h&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u63h",
+        "ids": ",us7000u63h,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 122,
+        "dmin": 1.507,
+        "rms": 0.74,
+        "gap": 82,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 98 km NW of Amagi, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.0916,
+          28.3407,
+          142.702
+        ]
+      },
+      "id": "us7000u63h"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.7,
+        "place": "19 km WNW of Ōtsuchi, Japan",
+        "time": 1797180835190,
+        "updated": 1797182433040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u611",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u611&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 340,
+        "net": "us",
+        "code": "7000u611",
+        "ids": ",us7000u611,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 52,
+        "dmin": 1.419,
+        "rms": 0.84,
+        "gap": 134,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.7 - 19 km WNW of Ōtsuchi, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.7133,
+          39.4607,
+          66.052
+        ]
+      },
+      "id": "us7000u611"
+    },
     {
       "type": "Feature",
       "properties": {
         "mag": 5,
         "place": "Mariana Islands region",
         "time": 1797124554844,
-        "updated": 1797146766235,
+        "updated": 1797211563854,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5xh&format=geojson",
@@ -128,6 +248,46 @@
         ]
       },
       "id": "us7000u5vw"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "108 km E of Miyako, Japan",
+        "time": 1797036660357,
+        "updated": 1797205405040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5rv",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5rv&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "us",
+        "code": "7000u5rv",
+        "ids": ",us7000u5rv,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 31,
+        "dmin": 1.898,
+        "rms": 0.46,
+        "gap": 189,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - 108 km E of Miyako, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.1896,
+          39.8139,
+          34.947
+        ]
+      },
+      "id": "us7000u5rv"
     },
     {
       "type": "Feature",
@@ -1053,9 +1213,9 @@
       "type": "Feature",
       "properties": {
         "mag": 4.4,
-        "place": "19 km ENE of Kuji, Japan",
-        "time": 1795906001214,
-        "updated": 1795914354040,
+        "place": "22 km NE of Noda, Japan",
+        "time": 1795906001353,
+        "updated": 1797221580040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue7n",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ue7n&format=geojson",
@@ -1072,19 +1232,19 @@
         "sources": ",us,",
         "types": ",origin,phase-data,",
         "nst": 36,
-        "dmin": 0.904,
-        "rms": 0.55,
+        "dmin": 0.935,
+        "rms": 0.56,
         "gap": 136,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.4 - 19 km ENE of Kuji, Japan"
+        "title": "M 4.4 - 22 km NE of Noda, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          141.9897,
-          40.229,
-          55.482
+          142.0379,
+          40.2255,
+          58.88
         ]
       },
       "id": "us6000ue7n"
@@ -67928,366 +68088,6 @@
         ]
       },
       "id": "us6000rute"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.1,
-        "place": "51 km NE of Hachinohe, Japan",
-        "time": 1765702281210,
-        "updated": 1773181128040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rn93",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rn93&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 259,
-        "net": "us",
-        "code": "7000rn93",
-        "ids": ",us7000rn93,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 16,
-        "dmin": 0.707,
-        "rms": 0.39,
-        "gap": 153,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.1 - 51 km NE of Hachinohe, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          141.9948,
-          40.7657,
-          57.69
-        ]
-      },
-      "id": "us7000rn93"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 5,
-        "place": "145 km E of Miyako, Japan",
-        "time": 1765699091223,
-        "updated": 1773181121040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rush",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rush&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 385,
-        "net": "us",
-        "code": "6000rush",
-        "ids": ",us6000rush,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 60,
-        "dmin": 2.191,
-        "rms": 0.73,
-        "gap": 120,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 5.0 - 145 km E of Miyako, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          143.6256,
-          39.8072,
-          10
-        ]
-      },
-      "id": "us6000rush"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.7,
-        "place": "Bonin Islands, Japan region",
-        "time": 1765695038296,
-        "updated": 1773181120040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rus9",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rus9&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 340,
-        "net": "us",
-        "code": "6000rus9",
-        "ids": ",us6000rus9,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 51,
-        "dmin": 1.491,
-        "rms": 1.03,
-        "gap": 75,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.7 - Bonin Islands, Japan region"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          140.802,
-          27.945,
-          10
-        ]
-      },
-      "id": "us6000rus9"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.4,
-        "place": "72 km SW of Basco, Philippines",
-        "time": 1765681800950,
-        "updated": 1773181128040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rn8x",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rn8x&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 298,
-        "net": "us",
-        "code": "7000rn8x",
-        "ids": ",us7000rn8x,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 24,
-        "dmin": 2.782,
-        "rms": 1.02,
-        "gap": 155,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.4 - 72 km SW of Basco, Philippines"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.4317,
-          20.0407,
-          35
-        ]
-      },
-      "id": "us7000rn8x"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.2,
-        "place": "159 km ENE of Noda, Japan",
-        "time": 1765667354146,
-        "updated": 1773181128040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rn7s",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rn7s&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 271,
-        "net": "us",
-        "code": "7000rn7s",
-        "ids": ",us7000rn7s,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 21,
-        "dmin": 1.564,
-        "rms": 0.33,
-        "gap": 138,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.2 - 159 km ENE of Noda, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          143.6278,
-          40.4899,
-          28.747
-        ]
-      },
-      "id": "us7000rn7s"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.4,
-        "place": "16 km S of Tomioka, Japan",
-        "time": 1765666378062,
-        "updated": 1773181120040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ruqm",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ruqm&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 298,
-        "net": "us",
-        "code": "6000ruqm",
-        "ids": ",us6000ruqm,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 31,
-        "dmin": 2.362,
-        "rms": 0.52,
-        "gap": 144,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.4 - 16 km S of Tomioka, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          141.0446,
-          37.183,
-          60.182
-        ]
-      },
-      "id": "us6000ruqm"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.5,
-        "place": "166 km ENE of Noda, Japan",
-        "time": 1765662577131,
-        "updated": 1773181120040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ruqc",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ruqc&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 312,
-        "net": "us",
-        "code": "6000ruqc",
-        "ids": ",us6000ruqc,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 58,
-        "dmin": 1.481,
-        "rms": 0.79,
-        "gap": 132,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.5 - 166 km ENE of Noda, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          143.6757,
-          40.5846,
-          31.769
-        ]
-      },
-      "id": "us6000ruqc"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.3,
-        "place": "Volcano Islands, Japan region",
-        "time": 1765653546047,
-        "updated": 1773181128040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rn7j",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rn7j&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 284,
-        "net": "us",
-        "code": "7000rn7j",
-        "ids": ",us7000rn7j,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 23,
-        "dmin": 4.946,
-        "rms": 1.05,
-        "gap": 115,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.3 - Volcano Islands, Japan region"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.2377,
-          22.4946,
-          40.329
-        ]
-      },
-      "id": "us7000rn7j"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.1,
-        "place": "38 km ENE of Hualien City, Taiwan",
-        "time": 1765648715349,
-        "updated": 1773181120040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rupb",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rupb&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 259,
-        "net": "us",
-        "code": "6000rupb",
-        "ids": ",us6000rupb,",
-        "sources": ",us,",
-        "types": ",moment-tensor,origin,phase-data,",
-        "nst": 56,
-        "dmin": 0.314,
-        "rms": 0.7,
-        "gap": 65,
-        "magType": "mwr",
-        "type": "earthquake",
-        "title": "M 4.1 - 38 km ENE of Hualien City, Taiwan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.9376,
-          24.146,
-          33.827
-        ]
-      },
-      "id": "us6000rupb"
     }
   ],
   "bbox": [

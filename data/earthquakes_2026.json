@@ -1,21 +1,141 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797158559000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01T00%3A00%3A00&endtime=2026-12-13T10%3A42%3A39&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
+    "generated": 1797247640000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01T00%3A00%3A00&endtime=2026-12-14T11%3A27%3A20&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
-    "count": 1569
+    "count": 1573
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "211 km SSE of Tateyama, Japan",
+        "time": 1797238597070,
+        "updated": 1797241167040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63r",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u63r&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 354,
+        "net": "us",
+        "code": "7000u63r",
+        "ids": ",us7000u63r,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 101,
+        "dmin": 3.712,
+        "rms": 0.86,
+        "gap": 74,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.8 - 211 km SSE of Tateyama, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.8369,
+          33.2576,
+          52.915
+        ]
+      },
+      "id": "us7000u63r"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "98 km NW of Amagi, Japan",
+        "time": 1797231712067,
+        "updated": 1797236720040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63h",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u63h&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u63h",
+        "ids": ",us7000u63h,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 122,
+        "dmin": 1.507,
+        "rms": 0.74,
+        "gap": 82,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 98 km NW of Amagi, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.0916,
+          28.3407,
+          142.702
+        ]
+      },
+      "id": "us7000u63h"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.7,
+        "place": "19 km WNW of Ōtsuchi, Japan",
+        "time": 1797180835190,
+        "updated": 1797182433040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u611",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u611&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 340,
+        "net": "us",
+        "code": "7000u611",
+        "ids": ",us7000u611,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 52,
+        "dmin": 1.419,
+        "rms": 0.84,
+        "gap": 134,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.7 - 19 km WNW of Ōtsuchi, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.7133,
+          39.4607,
+          66.052
+        ]
+      },
+      "id": "us7000u611"
+    },
     {
       "type": "Feature",
       "properties": {
         "mag": 5,
         "place": "Mariana Islands region",
         "time": 1797124554844,
-        "updated": 1797146766235,
+        "updated": 1797211563854,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5xh&format=geojson",
@@ -128,6 +248,46 @@
         ]
       },
       "id": "us7000u5vw"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "108 km E of Miyako, Japan",
+        "time": 1797036660357,
+        "updated": 1797205405040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5rv",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5rv&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "us",
+        "code": "7000u5rv",
+        "ids": ",us7000u5rv,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 31,
+        "dmin": 1.898,
+        "rms": 0.46,
+        "gap": 189,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - 108 km E of Miyako, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.1896,
+          39.8139,
+          34.947
+        ]
+      },
+      "id": "us7000u5rv"
     },
     {
       "type": "Feature",
@@ -1053,9 +1213,9 @@
       "type": "Feature",
       "properties": {
         "mag": 4.4,
-        "place": "19 km ENE of Kuji, Japan",
-        "time": 1795906001214,
-        "updated": 1795914354040,
+        "place": "22 km NE of Noda, Japan",
+        "time": 1795906001353,
+        "updated": 1797221580040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue7n",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ue7n&format=geojson",
@@ -1072,19 +1232,19 @@
         "sources": ",us,",
         "types": ",origin,phase-data,",
         "nst": 36,
-        "dmin": 0.904,
-        "rms": 0.55,
+        "dmin": 0.935,
+        "rms": 0.56,
         "gap": 136,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.4 - 19 km ENE of Kuji, Japan"
+        "title": "M 4.4 - 22 km NE of Noda, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          141.9897,
-          40.229,
-          55.482
+          142.0379,
+          40.2255,
+          58.88
         ]
       },
       "id": "us6000ue7n"
