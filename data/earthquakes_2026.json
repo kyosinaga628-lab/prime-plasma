@@ -1,14 +1,94 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797247640000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01T00%3A00%3A00&endtime=2026-12-14T11%3A27%3A20&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
+    "generated": 1797355869000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01T00%3A00%3A00&endtime=2026-12-15T17%3A31%3A08&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
-    "count": 1573
+    "count": 1576
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.7,
+        "place": "161 km ESE of Taira, Japan",
+        "time": 1797301199892,
+        "updated": 1797301956040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u693",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u693&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 340,
+        "net": "us",
+        "code": "7000u693",
+        "ids": ",us7000u693,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 46,
+        "dmin": 1.427,
+        "rms": 1.21,
+        "gap": 73,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 4.7 - 161 km ESE of Taira, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.6835,
+          26.1751,
+          10
+        ]
+      },
+      "id": "us7000u693"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "east of the Kuril Islands",
+        "time": 1797280942966,
+        "updated": 1797282431040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66t",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u66t&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u66t",
+        "ids": ",us7000u66t,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 29,
+        "dmin": 7.312,
+        "rms": 0.76,
+        "gap": 179,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - east of the Kuril Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.7548,
+          44.1877,
+          10
+        ]
+      },
+      "id": "us7000u66t"
+    },
     {
       "type": "Feature",
       "properties": {
@@ -135,7 +215,7 @@
         "mag": 5,
         "place": "Mariana Islands region",
         "time": 1797124554844,
-        "updated": 1797211563854,
+        "updated": 1797297958301,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5xh&format=geojson",
@@ -1812,10 +1892,10 @@
     {
       "type": "Feature",
       "properties": {
-        "mag": 4.4,
-        "place": "6 km NW of Tsunagi, Japan",
-        "time": 1795369571214,
-        "updated": 1796965427040,
+        "mag": 3.9,
+        "place": "15 km N of Tsunagi, Japan",
+        "time": 1795369571506,
+        "updated": 1797268476040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucth",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ucth&format=geojson",
@@ -1825,25 +1905,25 @@
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 298,
+        "sig": 234,
         "net": "us",
         "code": "6000ucth",
         "ids": ",us6000ucth,",
         "sources": ",us,",
         "types": ",moment-tensor,origin,phase-data,",
-        "nst": 32,
-        "dmin": 0.771,
-        "rms": 0.76,
-        "gap": 111,
-        "magType": "mb",
+        "nst": 39,
+        "dmin": 0.828,
+        "rms": 1.08,
+        "gap": 110,
+        "magType": "mwr",
         "type": "earthquake",
-        "title": "M 4.4 - 6 km NW of Tsunagi, Japan"
+        "title": "M 3.9 - 15 km N of Tsunagi, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          130.4273,
-          32.2817,
+          130.4662,
+          32.3716,
           10
         ]
       },
@@ -1852,10 +1932,50 @@
     {
       "type": "Feature",
       "properties": {
-        "mag": 4.6,
-        "place": "68 km SSE of Tateyama, Japan",
-        "time": 1795282244504,
-        "updated": 1795284030040,
+        "mag": 4.3,
+        "place": "Kuril Islands",
+        "time": 1795288283383,
+        "updated": 1797288836040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udxn",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000udxn&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "6000udxn",
+        "ids": ",us6000udxn,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 23,
+        "dmin": 6.047,
+        "rms": 0.67,
+        "gap": 150,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - Kuril Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.4759,
+          46.2548,
+          45.077
+        ]
+      },
+      "id": "us6000udxn"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "67 km SSE of Tateyama, Japan",
+        "time": 1795282246010,
+        "updated": 1797275622040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucn8",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ucn8&format=geojson",
@@ -1865,26 +1985,26 @@
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 326,
+        "sig": 312,
         "net": "us",
         "code": "6000ucn8",
         "ids": ",us6000ucn8,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 52,
-        "dmin": 2.575,
-        "rms": 0.67,
+        "nst": 63,
+        "dmin": 2.534,
+        "rms": 0.63,
         "gap": 108,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.6 - 68 km SSE of Tateyama, Japan"
+        "title": "M 4.5 - 67 km SSE of Tateyama, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          140.131,
-          34.4089,
-          65.465
+          140.0632,
+          34.3926,
+          76.979
         ]
       },
       "id": "us6000ucn8"
@@ -1932,10 +2052,10 @@
     {
       "type": "Feature",
       "properties": {
-        "mag": 4.2,
-        "place": "293 km S of Ōyama, Japan",
-        "time": 1795137607698,
-        "updated": 1795139399040,
+        "mag": 4.1,
+        "place": "291 km S of Ōyama, Japan",
+        "time": 1795137605720,
+        "updated": 1797316184040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uc4z",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uc4z&format=geojson",
@@ -1945,26 +2065,26 @@
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 271,
+        "sig": 259,
         "net": "us",
         "code": "6000uc4z",
         "ids": ",us6000uc4z,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 37,
-        "dmin": 3.569,
-        "rms": 0.38,
-        "gap": 140,
+        "nst": 39,
+        "dmin": 3.564,
+        "rms": 0.47,
+        "gap": 106,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.2 - 293 km S of Ōyama, Japan"
+        "title": "M 4.1 - 291 km S of Ōyama, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          138.4096,
-          31.9627,
-          312.575
+          138.4619,
+          31.9829,
+          291.27
         ]
       },
       "id": "us6000uc4z"
