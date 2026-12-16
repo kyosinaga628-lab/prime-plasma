@@ -1,14 +1,94 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797355867000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-12-15T17%3A31%3A07&endtime=2026-12-15T17%3A31%3A07&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
+    "generated": 1797417061000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-12-16T10%3A31%3A00&endtime=2026-12-16T10%3A31%3A00&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
-    "count": 1696
+    "count": 1693
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.7,
+        "place": "Bonin Islands, Japan region",
+        "time": 1797382848563,
+        "updated": 1797390521172,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6fx&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 0,
+        "alert": "green",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 500,
+        "net": "us",
+        "code": "7000u6fx",
+        "ids": ",usauto7000u6fx,us7000u6fx,",
+        "sources": ",usauto,us,",
+        "types": ",internal-moment-tensor,losspager,moment-tensor,origin,phase-data,shakemap,",
+        "nst": 132,
+        "dmin": 7.072,
+        "rms": 0.67,
+        "gap": 33,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.7 - Bonin Islands, Japan region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.92,
+          27.4159,
+          567.115
+        ]
+      },
+      "id": "us7000u6fx"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "Bonin Islands, Japan region",
+        "time": 1797357126042,
+        "updated": 1797358701040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dl",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6dl&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 354,
+        "net": "us",
+        "code": "7000u6dl",
+        "ids": ",us7000u6dl,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 104,
+        "dmin": 8.293,
+        "rms": 0.69,
+        "gap": 34,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 4.8 - Bonin Islands, Japan region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.6265,
+          28.5992,
+          10
+        ]
+      },
+      "id": "us7000u6dl"
+    },
     {
       "type": "Feature",
       "properties": {
@@ -215,7 +295,7 @@
         "mag": 5,
         "place": "Mariana Islands region",
         "time": 1797124554844,
-        "updated": 1797297958301,
+        "updated": 1797384360237,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5xh&format=geojson",
@@ -67648,206 +67728,6 @@
         ]
       },
       "id": "us6000rv9z"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.5,
-        "place": "Kuril Islands",
-        "time": 1765879729465,
-        "updated": 1773181124040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rv95",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rv95&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 312,
-        "net": "us",
-        "code": "6000rv95",
-        "ids": ",us6000rv95,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 155,
-        "dmin": 5.671,
-        "rms": 0.63,
-        "gap": 117,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.5 - Kuril Islands"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          153.2737,
-          48.1893,
-          140.047
-        ]
-      },
-      "id": "us6000rv95"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.2,
-        "place": "86 km NE of Otrada, Russia",
-        "time": 1765867222341,
-        "updated": 1773181129040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rnns",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rnns&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 271,
-        "net": "us",
-        "code": "7000rnns",
-        "ids": ",us7000rnns,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 116,
-        "dmin": 2.856,
-        "rms": 0.55,
-        "gap": 132,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.2 - 86 km NE of Otrada, Russia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          146.4943,
-          44.7058,
-          156.664
-        ]
-      },
-      "id": "us7000rnns"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 5.1,
-        "place": "133 km S of Honchō, Japan",
-        "time": 1765863531412,
-        "updated": 1773181124040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rv85",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rv85&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 400,
-        "net": "us",
-        "code": "6000rv85",
-        "ids": ",usauto6000rv85,us6000rv85,",
-        "sources": ",usauto,us,",
-        "types": ",internal-moment-tensor,moment-tensor,origin,phase-data,",
-        "nst": 137,
-        "dmin": 1.092,
-        "rms": 0.75,
-        "gap": 95,
-        "magType": "mww",
-        "type": "earthquake",
-        "title": "M 5.1 - 133 km S of Honchō, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          143.0232,
-          40.9265,
-          35
-        ]
-      },
-      "id": "us6000rv85"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.5,
-        "place": "29 km S of Ōfunato, Japan",
-        "time": 1765853135766,
-        "updated": 1773181123040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rv70",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rv70&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 312,
-        "net": "us",
-        "code": "6000rv70",
-        "ids": ",us6000rv70,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 51,
-        "dmin": 2.05,
-        "rms": 0.98,
-        "gap": 123,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.5 - 29 km S of Ōfunato, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          141.7486,
-          38.8057,
-          94.269
-        ]
-      },
-      "id": "us6000rv70"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.4,
-        "place": "123 km S of Honchō, Japan",
-        "time": 1765835089494,
-        "updated": 1773181123040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rv3r",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rv3r&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 298,
-        "net": "us",
-        "code": "6000rv3r",
-        "ids": ",us6000rv3r,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 59,
-        "dmin": 1.013,
-        "rms": 0.68,
-        "gap": 134,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.4 - 123 km S of Honchō, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          142.8972,
-          41.02,
-          41.31
-        ]
-      },
-      "id": "us6000rv3r"
     }
   ],
   "bbox": [
