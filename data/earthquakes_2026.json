@@ -1,21 +1,101 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797417062000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01T00%3A00%3A00&endtime=2026-12-16T10%3A31%3A02&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
+    "generated": 1797479435000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01T00%3A00%3A00&endtime=2026-12-17T03%3A50%3A35&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
-    "count": 1578
+    "count": 1580
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "268 km SSW of Severo-Kuril’sk, Russia",
+        "time": 1797442046219,
+        "updated": 1797445320040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6k3",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6k3&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 354,
+        "net": "us",
+        "code": "7000u6k3",
+        "ids": ",us7000u6k3,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 117,
+        "dmin": 5.037,
+        "rms": 0.45,
+        "gap": 94,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.8 - 268 km SSW of Severo-Kuril’sk, Russia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          154.79,
+          48.4266,
+          62.788
+        ]
+      },
+      "id": "us7000u6k3"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "277 km SSW of Severo-Kuril’sk, Russia",
+        "time": 1797414426959,
+        "updated": 1797417847040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ia",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6ia&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 385,
+        "net": "us",
+        "code": "7000u6ia",
+        "ids": ",us7000u6ia,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 110,
+        "dmin": 5.113,
+        "rms": 0.55,
+        "gap": 134,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.0 - 277 km SSW of Severo-Kuril’sk, Russia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          154.3261,
+          48.4697,
+          81.994
+        ]
+      },
+      "id": "us7000u6ia"
+    },
     {
       "type": "Feature",
       "properties": {
         "mag": 5.7,
         "place": "Bonin Islands, Japan region",
         "time": 1797382848563,
-        "updated": 1797390521172,
+        "updated": 1797469702948,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6fx&format=geojson",
@@ -295,7 +375,7 @@
         "mag": 5,
         "place": "Mariana Islands region",
         "time": 1797124554844,
-        "updated": 1797384360237,
+        "updated": 1797470769306,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5xh&format=geojson",
@@ -11255,7 +11335,7 @@
         "mag": 5,
         "place": "Mariana Islands region",
         "time": 1790168511754,
-        "updated": 1797116044040,
+        "updated": 1797426719170,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tx38",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tx38&format=geojson",

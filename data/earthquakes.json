@@ -1,21 +1,101 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797417061000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-12-16T10%3A31%3A00&endtime=2026-12-16T10%3A31%3A00&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
+    "generated": 1797479434000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-12-17T03%3A50%3A33&endtime=2026-12-17T03%3A50%3A33&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
-    "count": 1693
+    "count": 1685
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "268 km SSW of Severo-Kuril’sk, Russia",
+        "time": 1797442046219,
+        "updated": 1797445320040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6k3",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6k3&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 354,
+        "net": "us",
+        "code": "7000u6k3",
+        "ids": ",us7000u6k3,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 117,
+        "dmin": 5.037,
+        "rms": 0.45,
+        "gap": 94,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.8 - 268 km SSW of Severo-Kuril’sk, Russia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          154.79,
+          48.4266,
+          62.788
+        ]
+      },
+      "id": "us7000u6k3"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "277 km SSW of Severo-Kuril’sk, Russia",
+        "time": 1797414426959,
+        "updated": 1797417847040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ia",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6ia&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 385,
+        "net": "us",
+        "code": "7000u6ia",
+        "ids": ",us7000u6ia,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 110,
+        "dmin": 5.113,
+        "rms": 0.55,
+        "gap": 134,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.0 - 277 km SSW of Severo-Kuril’sk, Russia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          154.3261,
+          48.4697,
+          81.994
+        ]
+      },
+      "id": "us7000u6ia"
+    },
     {
       "type": "Feature",
       "properties": {
         "mag": 5.7,
         "place": "Bonin Islands, Japan region",
         "time": 1797382848563,
-        "updated": 1797390521172,
+        "updated": 1797469702948,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6fx&format=geojson",
@@ -295,7 +375,7 @@
         "mag": 5,
         "place": "Mariana Islands region",
         "time": 1797124554844,
-        "updated": 1797384360237,
+        "updated": 1797470769306,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5xh&format=geojson",
@@ -11255,7 +11335,7 @@
         "mag": 5,
         "place": "Mariana Islands region",
         "time": 1790168511754,
-        "updated": 1797116044040,
+        "updated": 1797426719170,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tx38",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tx38&format=geojson",
@@ -67328,406 +67408,6 @@
         ]
       },
       "id": "us7000rnpz"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.3,
-        "place": "67 km ENE of Shikotan, Russia",
-        "time": 1765943375592,
-        "updated": 1773928559040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rnq7",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rnq7&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 284,
-        "net": "us",
-        "code": "7000rnq7",
-        "ids": ",us7000rnq7,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 26,
-        "dmin": 3.536,
-        "rms": 0.68,
-        "gap": 137,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.3 - 67 km ENE of Shikotan, Russia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          147.4985,
-          44.0395,
-          35
-        ]
-      },
-      "id": "us7000rnq7"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.7,
-        "place": "170 km ESE of Tatsugō, Japan",
-        "time": 1765939417474,
-        "updated": 1773928559040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rvef",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rvef&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 340,
-        "net": "us",
-        "code": "6000rvef",
-        "ids": ",us6000rvef,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 30,
-        "dmin": 2.035,
-        "rms": 0.85,
-        "gap": 125,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.7 - 170 km ESE of Tatsugō, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          131.2057,
-          27.8628,
-          10
-        ]
-      },
-      "id": "us6000rvef"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.6,
-        "place": "145 km E of Kuril’sk, Russia",
-        "time": 1765936082534,
-        "updated": 1773928559040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rnps",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rnps&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 326,
-        "net": "us",
-        "code": "7000rnps",
-        "ids": ",us7000rnps,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 21,
-        "dmin": 5.134,
-        "rms": 1.44,
-        "gap": 146,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.6 - 145 km E of Kuril’sk, Russia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          149.7259,
-          45.2558,
-          75.248
-        ]
-      },
-      "id": "us7000rnps"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 5.2,
-        "place": "108 km ESE of Shikotan, Russia",
-        "time": 1765935850829,
-        "updated": 1773928559040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rve6",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rve6&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 416,
-        "net": "us",
-        "code": "6000rve6",
-        "ids": ",usauto6000rve6,us6000rve6,",
-        "sources": ",usauto,us,",
-        "types": ",internal-moment-tensor,moment-tensor,origin,phase-data,",
-        "nst": 71,
-        "dmin": 3.895,
-        "rms": 0.82,
-        "gap": 127,
-        "magType": "mww",
-        "type": "earthquake",
-        "title": "M 5.2 - 108 km ESE of Shikotan, Russia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          148.0251,
-          43.5441,
-          10
-        ]
-      },
-      "id": "us6000rve6"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 5.1,
-        "place": "160 km SE of Kuril’sk, Russia",
-        "time": 1765928054658,
-        "updated": 1773181125040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rvd5",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rvd5&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 400,
-        "net": "us",
-        "code": "6000rvd5",
-        "ids": ",us6000rvd5,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 82,
-        "dmin": 4.989,
-        "rms": 0.85,
-        "gap": 98,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 5.1 - 160 km SE of Kuril’sk, Russia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          149.5287,
-          44.3837,
-          35
-        ]
-      },
-      "id": "us6000rvd5"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.3,
-        "place": "62 km ENE of Hachinohe, Japan",
-        "time": 1765924118457,
-        "updated": 1773181130040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rnph",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rnph&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 284,
-        "net": "us",
-        "code": "7000rnph",
-        "ids": ",us7000rnph,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 30,
-        "dmin": 0.806,
-        "rms": 0.56,
-        "gap": 148,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.3 - 62 km ENE of Hachinohe, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          142.1268,
-          40.7972,
-          58.921
-        ]
-      },
-      "id": "us7000rnph"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.2,
-        "place": "199 km SSE of Shimoda, Japan",
-        "time": 1765919350505,
-        "updated": 1773181130040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rnpk",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rnpk&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 271,
-        "net": "us",
-        "code": "7000rnpk",
-        "ids": ",us7000rnpk,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 24,
-        "dmin": 0.205,
-        "rms": 0.75,
-        "gap": 138,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.2 - 199 km SSE of Shimoda, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.6336,
-          32.9767,
-          192.741
-        ]
-      },
-      "id": "us7000rnpk"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4,
-        "place": "190 km SE of Shikotan, Russia",
-        "time": 1765912703038,
-        "updated": 1773181124040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rvbp",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rvbp&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 246,
-        "net": "us",
-        "code": "6000rvbp",
-        "ids": ",us6000rvbp,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 41,
-        "dmin": 4.031,
-        "rms": 0.9,
-        "gap": 212,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.0 - 190 km SE of Shikotan, Russia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          148.5185,
-          42.6986,
-          10
-        ]
-      },
-      "id": "us6000rvbp"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.6,
-        "place": "119 km ESE of Shikotan, Russia",
-        "time": 1765906059569,
-        "updated": 1773181124040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rvb5",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rvb5&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 326,
-        "net": "us",
-        "code": "6000rvb5",
-        "ids": ",us6000rvb5,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 46,
-        "dmin": 3.89,
-        "rms": 0.87,
-        "gap": 135,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.6 - 119 km ESE of Shikotan, Russia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          148.0922,
-          43.3963,
-          10
-        ]
-      },
-      "id": "us6000rvb5"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.4,
-        "place": "17 km SW of Pos’yet, Russia",
-        "time": 1765895922997,
-        "updated": 1773181124040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rv9z",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rv9z&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 298,
-        "net": "us",
-        "code": "6000rv9z",
-        "ids": ",us6000rv9z,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 191,
-        "dmin": 1.922,
-        "rms": 0.62,
-        "gap": 83,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.4 - 17 km SW of Pos’yet, Russia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          130.6594,
-          42.539,
-          575.724
-        ]
-      },
-      "id": "us6000rv9z"
     }
   ],
   "bbox": [
@@ -67736,6 +67416,6 @@
     2.286,
     154.9857,
     49.8257,
-    575.724
+    571.637
   ]
 }
