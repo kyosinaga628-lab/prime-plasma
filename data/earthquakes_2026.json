@@ -1,14 +1,54 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797649189000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01T00%3A00%3A00&endtime=2026-12-19T02%3A59%3A48&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
+    "generated": 1797734727000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01T00%3A00%3A00&endtime=2026-12-20T02%3A45%3A27&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
-    "count": 1584
+    "count": 1585
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "102 km NE of Kuji, Japan",
+        "time": 1797715879253,
+        "updated": 1797724100040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bm",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7bm&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "7000u7bm",
+        "ids": ",us7000u7bm,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 32,
+        "dmin": 1.196,
+        "rms": 0.96,
+        "gap": 95,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 102 km NE of Kuji, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.6349,
+          40.8317,
+          53.072
+        ]
+      },
+      "id": "us7000u7bm"
+    },
     {
       "type": "Feature",
       "properties": {
@@ -95,17 +135,17 @@
         "mag": 7.1,
         "place": "East of Hokkaido, Japan",
         "time": 1797598485853,
-        "updated": 1797648595406,
+        "updated": 1797694791008,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u727&format=geojson",
-        "felt": 40,
+        "felt": 42,
         "cdi": 6.7,
-        "mmi": 6.601,
+        "mmi": 6.606,
         "alert": "yellow",
         "status": "reviewed",
         "tsunami": 1,
-        "sig": 802,
+        "sig": 804,
         "net": "us",
         "code": "7000u727",
         "ids": ",attq8rv9,us7000u727,usauto7000u727,",
@@ -535,7 +575,7 @@
         "mag": 5,
         "place": "Mariana Islands region",
         "time": 1797124554844,
-        "updated": 1797643567796,
+        "updated": 1797729967114,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5xh&format=geojson",
@@ -1133,9 +1173,9 @@
       "type": "Feature",
       "properties": {
         "mag": 4.3,
-        "place": "3 km NE of Funaishikawa, Japan",
-        "time": 1796401536969,
-        "updated": 1796665291040,
+        "place": "5 km E of Hitachi-ota, Japan",
+        "time": 1796401537997,
+        "updated": 1797706261040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufnk",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ufnk&format=geojson",
@@ -1151,20 +1191,20 @@
         "ids": ",us6000ufnk,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 29,
-        "dmin": 1.925,
-        "rms": 0.67,
+        "nst": 36,
+        "dmin": 1.918,
+        "rms": 0.72,
         "gap": 142,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.3 - 3 km NE of Funaishikawa, Japan"
+        "title": "M 4.3 - 5 km E of Hitachi-ota, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          140.5984,
-          36.4883,
-          64.791
+          140.5924,
+          36.5591,
+          71.101
         ]
       },
       "id": "us6000ufnk"
@@ -1492,10 +1532,10 @@
     {
       "type": "Feature",
       "properties": {
-        "mag": 4.6,
-        "place": "150 km E of Kuril’sk, Russia",
-        "time": 1796180311877,
-        "updated": 1796181545040,
+        "mag": 4.7,
+        "place": "153 km E of Kuril’sk, Russia",
+        "time": 1796180311686,
+        "updated": 1797731861040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueys",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ueys&format=geojson",
@@ -1505,26 +1545,26 @@
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 326,
+        "sig": 340,
         "net": "us",
         "code": "6000ueys",
         "ids": ",us6000ueys,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 23,
-        "dmin": 5.142,
-        "rms": 0.61,
-        "gap": 143,
+        "nst": 33,
+        "dmin": 5.168,
+        "rms": 0.7,
+        "gap": 135,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.6 - 150 km E of Kuril’sk, Russia"
+        "title": "M 4.7 - 153 km E of Kuril’sk, Russia"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          149.7926,
-          45.357,
-          79.83
+          149.8306,
+          45.354,
+          81.174
         ]
       },
       "id": "us6000ueys"
@@ -2453,9 +2493,9 @@
       "type": "Feature",
       "properties": {
         "mag": 4.2,
-        "place": "65 km SE of Ōfunato, Japan",
-        "time": 1795025399152,
-        "updated": 1796932043040,
+        "place": "73 km SE of Ōfunato, Japan",
+        "time": 1795025397432,
+        "updated": 1797705440040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udgw",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000udgw&format=geojson",
@@ -2472,19 +2512,19 @@
         "sources": ",us,",
         "types": ",origin,phase-data,",
         "nst": 14,
-        "dmin": 2.331,
-        "rms": 1.23,
+        "dmin": 2.381,
+        "rms": 0.65,
         "gap": 121,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.2 - 65 km SE of Ōfunato, Japan"
+        "title": "M 4.2 - 73 km SE of Ōfunato, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          142.2129,
-          38.6321,
-          77.548
+          142.3363,
+          38.6188,
+          58.642
         ]
       },
       "id": "us6000udgw"
@@ -2495,7 +2535,7 @@
         "mag": 5.3,
         "place": "7 km NNW of Tsunagi, Japan",
         "time": 1795022543507,
-        "updated": 1796928916040,
+        "updated": 1797706416040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tz1n",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000tz1n&format=geojson",
@@ -7815,12 +7855,12 @@
         "mag": 4.5,
         "place": "16 km NE of Panshan, China",
         "time": 1791957986594,
-        "updated": 1793889483040,
+        "updated": 1797726199378,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u27s",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u27s&format=geojson",
-        "felt": null,
-        "cdi": null,
+        "felt": 1,
+        "cdi": 5.3,
         "mmi": null,
         "alert": null,
         "status": "reviewed",
@@ -7830,7 +7870,7 @@
         "code": "6000u27s",
         "ids": ",us6000u27s,",
         "sources": ",us,",
-        "types": ",origin,phase-data,",
+        "types": ",dyfi,origin,phase-data,",
         "nst": 22,
         "dmin": 4.745,
         "rms": 0.84,
@@ -11292,10 +11332,10 @@
     {
       "type": "Feature",
       "properties": {
-        "mag": 4.4,
-        "place": "44 km SE of Onagawa Chō, Japan",
-        "time": 1790253040717,
-        "updated": 1793876445040,
+        "mag": 4.3,
+        "place": "40 km SE of Onagawa Chō, Japan",
+        "time": 1790253040678,
+        "updated": 1797720764040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tyva",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tyva&format=geojson",
@@ -11305,26 +11345,26 @@
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 298,
+        "sig": 284,
         "net": "us",
         "code": "6000tyva",
         "ids": ",us6000tyva,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 28,
-        "dmin": 2.648,
-        "rms": 0.81,
-        "gap": 145,
+        "nst": 25,
+        "dmin": 2.653,
+        "rms": 0.63,
+        "gap": 155,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.4 - 44 km SE of Onagawa Chō, Japan"
+        "title": "M 4.3 - 40 km SE of Onagawa Chō, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          141.8553,
-          38.2099,
-          63.936
+          141.7868,
+          38.1933,
+          60.336
         ]
       },
       "id": "us6000tyva"
