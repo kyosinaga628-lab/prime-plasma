@@ -1,12 +1,12 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797734726000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-12-20T02%3A45%3A25&endtime=2026-12-20T02%3A45%3A25&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
+    "generated": 1797822037000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-12-21T03%3A00%3A36&endtime=2026-12-21T03%3A00%3A36&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
-    "count": 1664
+    "count": 1654
   },
   "features": [
     {
@@ -135,17 +135,17 @@
         "mag": 7.1,
         "place": "East of Hokkaido, Japan",
         "time": 1797598485853,
-        "updated": 1797694791008,
+        "updated": 1797817447664,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u727&format=geojson",
-        "felt": 42,
+        "felt": 44,
         "cdi": 6.7,
         "mmi": 6.606,
         "alert": "yellow",
         "status": "reviewed",
         "tsunami": 1,
-        "sig": 804,
+        "sig": 805,
         "net": "us",
         "code": "7000u727",
         "ids": ",attq8rv9,us7000u727,usauto7000u727,",
@@ -575,7 +575,7 @@
         "mag": 5,
         "place": "Mariana Islands region",
         "time": 1797124554844,
-        "updated": 1797729967114,
+        "updated": 1797816357499,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5xh&format=geojson",
@@ -732,6 +732,46 @@
     {
       "type": "Feature",
       "properties": {
+        "mag": 4.4,
+        "place": "Bonin Islands, Japan region",
+        "time": 1797031353023,
+        "updated": 1797811128040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ub",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6ub&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "7000u6ub",
+        "ids": ",us7000u6ub,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 24,
+        "dmin": 1.075,
+        "rms": 0.62,
+        "gap": 161,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - Bonin Islands, Japan region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.3853,
+          27.1447,
+          10
+        ]
+      },
+      "id": "us7000u6ub"
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "mag": 5,
         "place": "104 km E of Tomioka, Japan",
         "time": 1797004409259,
@@ -813,9 +853,9 @@
       "type": "Feature",
       "properties": {
         "mag": 4.8,
-        "place": "53 km E of Onagawa Chō, Japan",
-        "time": 1796974824492,
-        "updated": 1796979779040,
+        "place": "57 km E of Onagawa Chō, Japan",
+        "time": 1796974824170,
+        "updated": 1797753009040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5k4",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5k4&format=geojson",
@@ -831,20 +871,20 @@
         "ids": ",us7000u5k4,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 48,
-        "dmin": 2.425,
-        "rms": 0.59,
-        "gap": 142,
+        "nst": 53,
+        "dmin": 2.387,
+        "rms": 0.53,
+        "gap": 134,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.8 - 53 km E of Onagawa Chō, Japan"
+        "title": "M 4.8 - 57 km E of Onagawa Chō, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          142.0541,
-          38.4865,
-          55.523
+          142.1018,
+          38.5394,
+          53.44
         ]
       },
       "id": "us7000u5k4"
@@ -1013,9 +1053,9 @@
       "type": "Feature",
       "properties": {
         "mag": 4.4,
-        "place": "13 km WSW of Yablochnyy, Russia",
-        "time": 1796507757731,
-        "updated": 1796527071040,
+        "place": "19 km W of Kholmsk, Russia",
+        "time": 1796507757237,
+        "updated": 1797735969040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug01",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ug01&format=geojson",
@@ -1031,19 +1071,19 @@
         "ids": ",us6000ug01,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 38,
-        "dmin": 0.618,
-        "rms": 0.98,
-        "gap": 97,
+        "nst": 43,
+        "dmin": 0.667,
+        "rms": 0.65,
+        "gap": 71,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.4 - 13 km WSW of Yablochnyy, Russia"
+        "title": "M 4.4 - 19 km W of Kholmsk, Russia"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          141.8845,
-          47.1105,
+          141.7928,
+          47.0434,
           10
         ]
       },
@@ -1412,10 +1452,10 @@
     {
       "type": "Feature",
       "properties": {
-        "mag": 4.4,
-        "place": "75 km SE of Iwaki, Japan",
-        "time": 1796207425853,
-        "updated": 1796209385040,
+        "mag": 4.5,
+        "place": "75 km ESE of Kitaibaraki, Japan",
+        "time": 1796207425724,
+        "updated": 1797782358040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf10",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uf10&format=geojson",
@@ -1425,25 +1465,25 @@
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 298,
+        "sig": 312,
         "net": "us",
         "code": "6000uf10",
         "ids": ",us6000uf10,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 38,
-        "dmin": 2.719,
-        "rms": 0.59,
-        "gap": 139,
+        "nst": 49,
+        "dmin": 2.716,
+        "rms": 0.58,
+        "gap": 121,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.4 - 75 km SE of Iwaki, Japan"
+        "title": "M 4.5 - 75 km ESE of Kitaibaraki, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          141.5853,
-          36.6745,
+          141.5828,
+          36.6555,
           35
         ]
       },
@@ -1493,9 +1533,9 @@
       "type": "Feature",
       "properties": {
         "mag": 4.4,
-        "place": "43 km SE of Yilan, Taiwan",
-        "time": 1796185938484,
-        "updated": 1796257952040,
+        "place": "45 km SSE of Yilan, Taiwan",
+        "time": 1796185938297,
+        "updated": 1797747891040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uezb",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uezb&format=geojson",
@@ -1511,19 +1551,19 @@
         "ids": ",us6000uezb,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 43,
-        "dmin": 0.466,
-        "rms": 0.92,
-        "gap": 57,
+        "nst": 48,
+        "dmin": 0.439,
+        "rms": 0.79,
+        "gap": 58,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.4 - 43 km SE of Yilan, Taiwan"
+        "title": "M 4.4 - 45 km SSE of Yilan, Taiwan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          122.0069,
-          24.4446,
+          121.9951,
+          24.4111,
           10
         ]
       },
@@ -2572,10 +2612,10 @@
     {
       "type": "Feature",
       "properties": {
-        "mag": 5.3,
-        "place": "91 km NW of Ryōtsu-minato, Japan",
-        "time": 1794994620673,
-        "updated": 1796916396040,
+        "mag": 4.8,
+        "place": "90 km NW of Ryōtsu-minato, Japan",
+        "time": 1794994620586,
+        "updated": 1797772308040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyyw",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000tyyw&format=geojson",
@@ -2585,25 +2625,25 @@
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 432,
+        "sig": 355,
         "net": "us",
         "code": "7000tyyw",
         "ids": ",us7000tyyw,",
         "sources": ",us,",
-        "types": ",dyfi,origin,phase-data,",
+        "types": ",dyfi,moment-tensor,origin,phase-data,",
         "nst": 188,
-        "dmin": 2.226,
-        "rms": 0.44,
+        "dmin": 2.204,
+        "rms": 0.37,
         "gap": 96,
-        "magType": "mb",
+        "magType": "mww",
         "type": "earthquake",
-        "title": "M 5.3 - 91 km NW of Ryōtsu-minato, Japan"
+        "title": "M 4.8 - 90 km NW of Ryōtsu-minato, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          137.8375,
-          38.7573,
+          137.8154,
+          38.733,
           10
         ]
       },
@@ -7732,10 +7772,10 @@
     {
       "type": "Feature",
       "properties": {
-        "mag": 4.5,
-        "place": "97 km ESE of Takahagi, Japan",
-        "time": 1792029928910,
-        "updated": 1793832065040,
+        "mag": 3.8,
+        "place": "106 km ESE of Kitaibaraki, Japan",
+        "time": 1792029926848,
+        "updated": 1797807718040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u2dw",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u2dw&format=geojson",
@@ -7745,26 +7785,26 @@
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 312,
+        "sig": 222,
         "net": "us",
         "code": "6000u2dw",
         "ids": ",us6000u2dw,",
         "sources": ",us,",
-        "types": ",origin,phase-data,",
+        "types": ",moment-tensor,origin,phase-data,",
         "nst": 24,
-        "dmin": 2.853,
-        "rms": 0.64,
+        "dmin": 2.94,
+        "rms": 0.89,
         "gap": 149,
-        "magType": "mb",
+        "magType": "mwr",
         "type": "earthquake",
-        "title": "M 4.5 - 97 km ESE of Takahagi, Japan"
+        "title": "M 3.8 - 106 km ESE of Kitaibaraki, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          141.7455,
-          36.4204,
-          40.63
+          141.8553,
+          36.421,
+          26.344
         ]
       },
       "id": "us6000u2dw"
@@ -66128,446 +66168,6 @@
         ]
       },
       "id": "us7000rpwd"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 5.1,
-        "place": "83 km ESE of Shikotan, Russia",
-        "time": 1766282738318,
-        "updated": 1773928568040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rw9k",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rw9k&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 400,
-        "net": "us",
-        "code": "6000rw9k",
-        "ids": ",us6000rw9k,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 64,
-        "dmin": 3.708,
-        "rms": 0.94,
-        "gap": 135,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 5.1 - 83 km ESE of Shikotan, Russia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          147.717,
-          43.5958,
-          35
-        ]
-      },
-      "id": "us6000rw9k"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 5.4,
-        "place": "57 km ENE of Misawa, Japan",
-        "time": 1766280543535,
-        "updated": 1773928568040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rw94",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rw94&format=geojson",
-        "felt": 4,
-        "cdi": 3.4,
-        "mmi": 4.073,
-        "alert": "green",
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 450,
-        "net": "us",
-        "code": "6000rw94",
-        "ids": ",us6000rw94,usauto6000rw94,pt25355000,",
-        "sources": ",us,usauto,pt,",
-        "types": ",dyfi,internal-moment-tensor,internal-origin,losspager,moment-tensor,origin,phase-data,shakemap,",
-        "nst": 116,
-        "dmin": 0.749,
-        "rms": 0.89,
-        "gap": 63,
-        "magType": "mww",
-        "type": "earthquake",
-        "title": "M 5.4 - 57 km ENE of Misawa, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          142.0514,
-          40.8014,
-          57.224
-        ]
-      },
-      "id": "us6000rw94"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.4,
-        "place": "91 km NNE of Shikotan, Russia",
-        "time": 1766277205104,
-        "updated": 1773928568040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rpw7",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rpw7&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 298,
-        "net": "us",
-        "code": "7000rpw7",
-        "ids": ",us7000rpw7,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 24,
-        "dmin": 3.423,
-        "rms": 1.13,
-        "gap": 154,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.4 - 91 km NNE of Shikotan, Russia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          147.3328,
-          44.4939,
-          78.971
-        ]
-      },
-      "id": "us7000rpw7"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.9,
-        "place": "86 km ESE of Shikotan, Russia",
-        "time": 1766276761790,
-        "updated": 1773928568040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rw91",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rw91&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 369,
-        "net": "us",
-        "code": "6000rw91",
-        "ids": ",us6000rw91,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 32,
-        "dmin": 3.715,
-        "rms": 1.04,
-        "gap": 155,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.9 - 86 km ESE of Shikotan, Russia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          147.7479,
-          43.5603,
-          35
-        ]
-      },
-      "id": "us6000rw91"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 5,
-        "place": "97 km ESE of Shikotan, Russia",
-        "time": 1766276544035,
-        "updated": 1773928568040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rw90",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rw90&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 385,
-        "net": "us",
-        "code": "6000rw90",
-        "ids": ",us6000rw90,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 121,
-        "dmin": 3.83,
-        "rms": 0.92,
-        "gap": 134,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 5.0 - 97 km ESE of Shikotan, Russia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          147.8963,
-          43.601,
-          35
-        ]
-      },
-      "id": "us6000rw90"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.9,
-        "place": "100 km ESE of Shikotan, Russia",
-        "time": 1766276341633,
-        "updated": 1773928568040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rw8v",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rw8v&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 369,
-        "net": "us",
-        "code": "6000rw8v",
-        "ids": ",us6000rw8v,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 102,
-        "dmin": 3.814,
-        "rms": 0.82,
-        "gap": 135,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.9 - 100 km ESE of Shikotan, Russia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          147.9119,
-          43.5316,
-          10
-        ]
-      },
-      "id": "us6000rw8v"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.8,
-        "place": "91 km ESE of Shikotan, Russia",
-        "time": 1766274388368,
-        "updated": 1773928568040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rw8p",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rw8p&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 354,
-        "net": "us",
-        "code": "6000rw8p",
-        "ids": ",us6000rw8p,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 80,
-        "dmin": 3.799,
-        "rms": 0.7,
-        "gap": 135,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.8 - 91 km ESE of Shikotan, Russia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          147.8298,
-          43.6347,
-          10
-        ]
-      },
-      "id": "us6000rw8p"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 5.2,
-        "place": "70 km SSE of Nemuro, Japan",
-        "time": 1766235534590,
-        "updated": 1773928567040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rw6s",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rw6s&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 416,
-        "net": "us",
-        "code": "6000rw6s",
-        "ids": ",us6000rw6s,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 79,
-        "dmin": 2.197,
-        "rms": 0.66,
-        "gap": 122,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 5.2 - 70 km SSE of Nemuro, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.9512,
-          42.752,
-          35
-        ]
-      },
-      "id": "us6000rw6s"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.8,
-        "place": "75 km SE of Nemuro, Japan",
-        "time": 1766234034746,
-        "updated": 1773928567040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rpma",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rpma&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 354,
-        "net": "us",
-        "code": "7000rpma",
-        "ids": ",us7000rpma,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 46,
-        "dmin": 2.332,
-        "rms": 0.62,
-        "gap": 187,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.8 - 75 km SE of Nemuro, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          146.1329,
-          42.7784,
-          30.408
-        ]
-      },
-      "id": "us7000rpma"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 5.2,
-        "place": "78 km SSE of Nemuro, Japan",
-        "time": 1766233827992,
-        "updated": 1773928567040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rw6m",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rw6m&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 416,
-        "net": "us",
-        "code": "6000rw6m",
-        "ids": ",usauto6000rw6m,us6000rw6m,",
-        "sources": ",usauto,us,",
-        "types": ",internal-moment-tensor,moment-tensor,origin,phase-data,",
-        "nst": 100,
-        "dmin": 2.257,
-        "rms": 0.59,
-        "gap": 119,
-        "magType": "mww",
-        "type": "earthquake",
-        "title": "M 5.2 - 78 km SSE of Nemuro, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          146.0547,
-          42.7096,
-          10
-        ]
-      },
-      "id": "us6000rw6m"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.3,
-        "place": "55 km ESE of Shikotan, Russia",
-        "time": 1766208815761,
-        "updated": 1773928566040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rplw",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rplw&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 284,
-        "net": "us",
-        "code": "7000rplw",
-        "ids": ",us7000rplw,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 16,
-        "dmin": 3.46,
-        "rms": 1.01,
-        "gap": 204,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.3 - 55 km ESE of Shikotan, Russia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          147.3447,
-          43.5911,
-          55.299
-        ]
-      },
-      "id": "us7000rplw"
     }
   ],
   "bbox": [
