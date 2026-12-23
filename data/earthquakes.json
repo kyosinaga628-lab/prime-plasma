@@ -1,12 +1,12 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797914813000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-12-22T04%3A46%3A53&endtime=2026-12-22T04%3A46%3A53&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
+    "generated": 1797998228000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-12-23T03%3A57%3A07&endtime=2026-12-23T03%3A57%3A07&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.8.4",
-    "count": 1642
+    "count": 1640
   },
   "features": [
     {
@@ -695,7 +695,7 @@
         "mag": 5,
         "place": "Mariana Islands region",
         "time": 1797124554844,
-        "updated": 1797902877675,
+        "updated": 1797989158476,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5xh&format=geojson",
@@ -935,13 +935,13 @@
         "mag": 5,
         "place": "77 km ENE of Mutsu, Japan",
         "time": 1796993902665,
-        "updated": 1797032268497,
+        "updated": 1797969866771,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ld",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5ld&format=geojson",
         "felt": 1,
         "cdi": 3.4,
-        "mmi": 3.868,
+        "mmi": 3.837,
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
@@ -1732,6 +1732,46 @@
     {
       "type": "Feature",
       "properties": {
+        "mag": 4.3,
+        "place": "179 km NNW of Pagudpud, Philippines",
+        "time": 1796132527221,
+        "updated": 1797980756040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugzr",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ugzr&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "6000ugzr",
+        "ids": ",us6000ugzr,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 32,
+        "dmin": 2.866,
+        "rms": 1.32,
+        "gap": 113,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 179 km NNW of Pagudpud, Philippines"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.158,
+          20.0703,
+          10
+        ]
+      },
+      "id": "us6000ugzr"
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "mag": 4.6,
         "place": "74 km S of Shikotan, Russia",
         "time": 1796129567316,
@@ -2088,6 +2128,46 @@
         ]
       },
       "id": "us6000ufcg"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "148 km SSE of Wada, Japan",
+        "time": 1795761325273,
+        "updated": 1797945856040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufca",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ufca&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "6000ufca",
+        "ids": ",us6000ufca,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 23,
+        "dmin": 3.331,
+        "rms": 0.74,
+        "gap": 164,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 148 km SSE of Wada, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.8087,
+          33.8712,
+          75.71
+        ]
+      },
+      "id": "us6000ufca"
     },
     {
       "type": "Feature",
@@ -65528,166 +65608,6 @@
         ]
       },
       "id": "us7000rkb9"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.3,
-        "place": "87 km SSE of Onagawa Chō, Japan",
-        "time": 1766446135308,
-        "updated": 1773928572040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rpy0",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rpy0&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 284,
-        "net": "us",
-        "code": "7000rpy0",
-        "ids": ",us7000rpy0,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 24,
-        "dmin": 3.087,
-        "rms": 0.46,
-        "gap": 150,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.3 - 87 km SSE of Onagawa Chō, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          141.9747,
-          37.7797,
-          58.699
-        ]
-      },
-      "id": "us7000rpy0"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.2,
-        "place": "12 km W of Hiroo, Japan",
-        "time": 1766433828432,
-        "updated": 1773928572040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rpy2",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rpy2&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 271,
-        "net": "us",
-        "code": "7000rpy2",
-        "ids": ",us7000rpy2,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 28,
-        "dmin": 0.261,
-        "rms": 0.38,
-        "gap": 143,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.2 - 12 km W of Hiroo, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          143.1513,
-          42.2758,
-          65.468
-        ]
-      },
-      "id": "us7000rpy2"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.2,
-        "place": "98 km ESE of Shikotan, Russia",
-        "time": 1766421075504,
-        "updated": 1773928572040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rpxs",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rpxs&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 271,
-        "net": "us",
-        "code": "7000rpxs",
-        "ids": ",us7000rpxs,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 28,
-        "dmin": 3.707,
-        "rms": 0.77,
-        "gap": 206,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.2 - 98 km ESE of Shikotan, Russia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          147.8202,
-          43.406,
-          52.276
-        ]
-      },
-      "id": "us7000rpxs"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.9,
-        "place": "155 km NNE of Hirara, Japan",
-        "time": 1766407089654,
-        "updated": 1773928571040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000rwh8",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000rwh8&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 369,
-        "net": "us",
-        "code": "6000rwh8",
-        "ids": ",us6000rwh8,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 60,
-        "dmin": 2.119,
-        "rms": 0.87,
-        "gap": 88,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.9 - 155 km NNE of Hirara, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          126.0921,
-          26.0146,
-          89.971
-        ]
-      },
-      "id": "us6000rwh8"
     }
   ],
   "bbox": [
