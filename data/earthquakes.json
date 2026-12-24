@@ -1,14 +1,94 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797998228000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-12-23T03%3A57%3A07&endtime=2026-12-23T03%3A57%3A07&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
+    "generated": 1798084816000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-12-24T04%3A00%3A16&endtime=2026-12-24T04%3A00%3A16&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.8.4",
-    "count": 1640
+    "count": 1638
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "9 km WNW of Ōzu, Japan",
+        "time": 1798077345185,
+        "updated": 1798078679040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u88z",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u88z&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u88z",
+        "ids": ",us7000u88z,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 29,
+        "dmin": 1.198,
+        "rms": 0.91,
+        "gap": 97,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 9 km WNW of Ōzu, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.461,
+          33.5463,
+          48.282
+        ]
+      },
+      "id": "us7000u88z"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "Bonin Islands, Japan region",
+        "time": 1797995278243,
+        "updated": 1797999699040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u80r",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u80r&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "us",
+        "code": "7000u80r",
+        "ids": ",us7000u80r,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 43,
+        "dmin": 7.687,
+        "rms": 0.93,
+        "gap": 116,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - Bonin Islands, Japan region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7224,
+          27.8918,
+          467.245
+        ]
+      },
+      "id": "us7000u80r"
+    },
     {
       "type": "Feature",
       "properties": {
@@ -695,7 +775,7 @@
         "mag": 5,
         "place": "Mariana Islands region",
         "time": 1797124554844,
-        "updated": 1797989158476,
+        "updated": 1798075562070,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5xh&format=geojson",
@@ -1092,10 +1172,10 @@
     {
       "type": "Feature",
       "properties": {
-        "mag": 4.2,
-        "place": "54 km ENE of Noda, Japan",
-        "time": 1796762515230,
-        "updated": 1796764173040,
+        "mag": 4.3,
+        "place": "49 km ENE of Noda, Japan",
+        "time": 1796762515699,
+        "updated": 1798046509040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh1z",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uh1z&format=geojson",
@@ -1105,26 +1185,26 @@
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 271,
+        "sig": 284,
         "net": "us",
         "code": "6000uh1z",
         "ids": ",us6000uh1z,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 23,
-        "dmin": 1.167,
-        "rms": 0.6,
-        "gap": 205,
+        "nst": 34,
+        "dmin": 1.128,
+        "rms": 0.62,
+        "gap": 145,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.2 - 54 km ENE of Noda, Japan"
+        "title": "M 4.3 - 49 km ENE of Noda, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          142.4234,
-          40.2577,
-          46.632
+          142.3651,
+          40.258,
+          53.364
         ]
       },
       "id": "us6000uh1z"
@@ -11815,7 +11895,7 @@
         "mag": 5,
         "place": "Mariana Islands region",
         "time": 1790168511754,
-        "updated": 1797426719170,
+        "updated": 1798031513632,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tx38",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tx38&format=geojson",
@@ -65448,166 +65528,6 @@
         ]
       },
       "id": "us7000rq46"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.3,
-        "place": "101 km SSW of Urakawa, Japan",
-        "time": 1766535499787,
-        "updated": 1775083732040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rq3x",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rq3x&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 284,
-        "net": "us",
-        "code": "7000rq3x",
-        "ids": ",us7000rq3x,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 21,
-        "dmin": 0.889,
-        "rms": 0.58,
-        "gap": 175,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.3 - 101 km SSW of Urakawa, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          142.5146,
-          41.2672,
-          53.512
-        ]
-      },
-      "id": "us7000rq3x"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.2,
-        "place": "93 km ESE of Shikotan, Russia",
-        "time": 1766495970985,
-        "updated": 1773928573040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rq38",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rq38&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 271,
-        "net": "us",
-        "code": "7000rq38",
-        "ids": ",us7000rq38,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 27,
-        "dmin": 3.65,
-        "rms": 0.7,
-        "gap": 192,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.2 - 93 km ESE of Shikotan, Russia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          147.7436,
-          43.3943,
-          45.258
-        ]
-      },
-      "id": "us7000rq38"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 5.2,
-        "place": "160 km SSE of Shima, Japan",
-        "time": 1766483062202,
-        "updated": 1773928573040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rkbm",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rkbm&format=geojson",
-        "felt": 2,
-        "cdi": 2.2,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 416,
-        "net": "us",
-        "code": "7000rkbm",
-        "ids": ",us7000rkbm,usauto7000rkbm,",
-        "sources": ",us,usauto,",
-        "types": ",dyfi,internal-moment-tensor,origin,phase-data,",
-        "nst": 173,
-        "dmin": 1.711,
-        "rms": 0.54,
-        "gap": 44,
-        "magType": "mww",
-        "type": "earthquake",
-        "title": "M 5.2 - 160 km SSE of Shima, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          137.7749,
-          33.1242,
-          334.154
-        ]
-      },
-      "id": "us7000rkbm"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.2,
-        "place": "27 km SSE of Hualien City, Taiwan",
-        "time": 1766475969609,
-        "updated": 1773928573040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rkb9",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rkb9&format=geojson",
-        "felt": 2,
-        "cdi": 3.3,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 272,
-        "net": "us",
-        "code": "7000rkb9",
-        "ids": ",us7000rkb9,",
-        "sources": ",us,",
-        "types": ",dyfi,moment-tensor,origin,phase-data,",
-        "nst": 50,
-        "dmin": 0.439,
-        "rms": 0.66,
-        "gap": 67,
-        "magType": "mwr",
-        "type": "earthquake",
-        "title": "M 4.2 - 27 km SSE of Hualien City, Taiwan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.658,
-          23.7369,
-          36.575
-        ]
-      },
-      "id": "us7000rkb9"
     }
   ],
   "bbox": [
