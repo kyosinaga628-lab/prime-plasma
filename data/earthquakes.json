@@ -1,26 +1,106 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798084816000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-12-24T04%3A00%3A16&endtime=2026-12-24T04%3A00%3A16&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
+    "generated": 1798170461000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-12-25T03%3A47%3A41&endtime=2026-12-25T03%3A47%3A41&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
     "title": "USGS Earthquakes",
     "status": 200,
-    "api": "2.8.4",
-    "count": 1638
+    "api": "2.9.0",
+    "count": 1635
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "2 km S of Yamato, Japan",
+        "time": 1798153223005,
+        "updated": 1798158372633,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8dl",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8dl&format=geojson",
+        "felt": 6,
+        "cdi": 2.7,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 356,
+        "net": "us",
+        "code": "7000u8dl",
+        "ids": ",us7000u8dl,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 43,
+        "dmin": 1.485,
+        "rms": 0.45,
+        "gap": 133,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.8 - 2 km S of Yamato, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.4503,
+          35.4465,
+          106.938
+        ]
+      },
+      "id": "us7000u8dl"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.1,
+        "place": "88 km SE of Shinmachi, Japan",
+        "time": 1798085189632,
+        "updated": 1798153649609,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89g",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u89g&format=geojson",
+        "felt": 2,
+        "cdi": 4.3,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 401,
+        "net": "us",
+        "code": "7000u89g",
+        "ids": ",us7000u89g,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 56,
+        "dmin": 3.001,
+        "rms": 1.28,
+        "gap": 121,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.1 - 88 km SE of Shinmachi, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.0788,
+          34.6553,
+          42.351
+        ]
+      },
+      "id": "us7000u89g"
+    },
     {
       "type": "Feature",
       "properties": {
         "mag": 4.5,
         "place": "9 km WNW of Ōzu, Japan",
         "time": 1798077345185,
-        "updated": 1798078679040,
+        "updated": 1798154015130,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u88z",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u88z&format=geojson",
-        "felt": null,
-        "cdi": null,
+        "felt": 1,
+        "cdi": 2,
         "mmi": null,
         "alert": null,
         "status": "reviewed",
@@ -30,7 +110,7 @@
         "code": "7000u88z",
         "ids": ",us7000u88z,",
         "sources": ",us,",
-        "types": ",origin,phase-data,",
+        "types": ",dyfi,origin,phase-data,",
         "nst": 29,
         "dmin": 1.198,
         "rms": 0.91,
@@ -534,8 +614,8 @@
       "properties": {
         "mag": 4.8,
         "place": "Bonin Islands, Japan region",
-        "time": 1797357126042,
-        "updated": 1797358701040,
+        "time": 1797357126068,
+        "updated": 1798145012040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dl",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6dl&format=geojson",
@@ -550,11 +630,11 @@
         "code": "7000u6dl",
         "ids": ",us7000u6dl,",
         "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 104,
-        "dmin": 8.293,
-        "rms": 0.69,
-        "gap": 34,
+        "types": ",moment-tensor,origin,phase-data,",
+        "nst": 117,
+        "dmin": 1.514,
+        "rms": 0.6,
+        "gap": 33,
         "magType": "mww",
         "type": "earthquake",
         "title": "M 4.8 - Bonin Islands, Japan region"
@@ -562,8 +642,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          142.6265,
-          28.5992,
+          142.5725,
+          28.5757,
           10
         ]
       },
@@ -775,7 +855,7 @@
         "mag": 5,
         "place": "Mariana Islands region",
         "time": 1797124554844,
-        "updated": 1798075562070,
+        "updated": 1798161965623,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5xh&format=geojson",
@@ -1168,6 +1248,46 @@
         ]
       },
       "id": "us7000u5i7"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4,
+        "place": "Mariana Islands region",
+        "time": 1796929566292,
+        "updated": 1798129557040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6vg",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6vg&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 246,
+        "net": "us",
+        "code": "7000u6vg",
+        "ids": ",us7000u6vg,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 21,
+        "dmin": 5.731,
+        "rms": 0.49,
+        "gap": 166,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.0 - Mariana Islands region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.8583,
+          21.8864,
+          35
+        ]
+      },
+      "id": "us7000u6vg"
     },
     {
       "type": "Feature",
@@ -65288,246 +65408,6 @@
         ]
       },
       "id": "us7000rq5f"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.9,
-        "place": "88 km E of Shikotan, Russia",
-        "time": 1766617211481,
-        "updated": 1775083685040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rkml",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rkml&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 369,
-        "net": "us",
-        "code": "7000rkml",
-        "ids": ",us7000rkml,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 113,
-        "dmin": 3.793,
-        "rms": 0.41,
-        "gap": 135,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.9 - 88 km E of Shikotan, Russia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          147.8058,
-          43.6603,
-          47.63
-        ]
-      },
-      "id": "us7000rkml"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.2,
-        "place": "83 km ESE of Yujing, Taiwan",
-        "time": 1766605272145,
-        "updated": 1775083683040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rkl6",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rkl6&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 271,
-        "net": "us",
-        "code": "7000rkl6",
-        "ids": ",us7000rkl6,",
-        "sources": ",us,",
-        "types": ",moment-tensor,origin,phase-data,",
-        "nst": 43,
-        "dmin": 0.145,
-        "rms": 0.71,
-        "gap": 78,
-        "magType": "mwr",
-        "type": "earthquake",
-        "title": "M 4.2 - 83 km ESE of Yujing, Taiwan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.2247,
-          22.8735,
-          7.075
-        ]
-      },
-      "id": "us7000rkl6"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.1,
-        "place": "84 km E of Shikotan, Russia",
-        "time": 1766605123045,
-        "updated": 1775083733040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rq4g",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rq4g&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 259,
-        "net": "us",
-        "code": "7000rq4g",
-        "ids": ",us7000rq4g,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 19,
-        "dmin": 3.76,
-        "rms": 0.57,
-        "gap": 183,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.1 - 84 km E of Shikotan, Russia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          147.7755,
-          43.7595,
-          55.342
-        ]
-      },
-      "id": "us7000rq4g"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.3,
-        "place": "108 km ESE of Shikotan, Russia",
-        "time": 1766579976537,
-        "updated": 1775083733040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rq47",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rq47&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 284,
-        "net": "us",
-        "code": "7000rq47",
-        "ids": ",us7000rq47,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 18,
-        "dmin": 3.914,
-        "rms": 0.8,
-        "gap": 205,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.3 - 108 km ESE of Shikotan, Russia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          148.0311,
-          43.583,
-          30.203
-        ]
-      },
-      "id": "us7000rq47"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 6,
-        "place": "2025 Taitung, Taiwan Earthquake",
-        "time": 1766569626669,
-        "updated": 1775083681040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rkjm",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rkjm&format=geojson",
-        "felt": 61,
-        "cdi": 6,
-        "mmi": 6.707,
-        "alert": "green",
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 600,
-        "net": "us",
-        "code": "7000rkjm",
-        "ids": ",us7000rkjm,usauto7000rkjm,pt25358000,at00t7rpuh,",
-        "sources": ",us,usauto,pt,at,",
-        "types": ",dyfi,earthquake-name,ground-failure,impact-text,internal-moment-tensor,internal-origin,losspager,moment-tensor,origin,phase-data,shakemap,significance,",
-        "nst": 212,
-        "dmin": 0.176,
-        "rms": 0.62,
-        "gap": 47,
-        "magType": "mww",
-        "type": "earthquake",
-        "title": "M 6.0 - 2025 Taitung, Taiwan Earthquake"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.2494,
-          22.8982,
-          8
-        ]
-      },
-      "id": "us7000rkjm"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.1,
-        "place": "116 km S of Honchō, Japan",
-        "time": 1766549069118,
-        "updated": 1775083733040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rq46",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rq46&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 259,
-        "net": "us",
-        "code": "7000rq46",
-        "ids": ",us7000rq46,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 17,
-        "dmin": 0.967,
-        "rms": 0.54,
-        "gap": 153,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.1 - 116 km S of Honchō, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          142.8297,
-          41.0788,
-          42.891
-        ]
-      },
-      "id": "us7000rq46"
     }
   ],
   "bbox": [

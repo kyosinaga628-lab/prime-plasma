@@ -1,26 +1,106 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798084817000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01T00%3A00%3A00&endtime=2026-12-24T04%3A00%3A17&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
+    "generated": 1798170462000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01T00%3A00%3A00&endtime=2026-12-25T03%3A47%3A42&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
     "title": "USGS Earthquakes",
     "status": 200,
-    "api": "2.8.4",
-    "count": 1594
+    "api": "2.9.0",
+    "count": 1597
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "2 km S of Yamato, Japan",
+        "time": 1798153223005,
+        "updated": 1798158372633,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8dl",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8dl&format=geojson",
+        "felt": 6,
+        "cdi": 2.7,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 356,
+        "net": "us",
+        "code": "7000u8dl",
+        "ids": ",us7000u8dl,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 43,
+        "dmin": 1.485,
+        "rms": 0.45,
+        "gap": 133,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.8 - 2 km S of Yamato, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.4503,
+          35.4465,
+          106.938
+        ]
+      },
+      "id": "us7000u8dl"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.1,
+        "place": "88 km SE of Shinmachi, Japan",
+        "time": 1798085189632,
+        "updated": 1798153649609,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89g",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u89g&format=geojson",
+        "felt": 2,
+        "cdi": 4.3,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 401,
+        "net": "us",
+        "code": "7000u89g",
+        "ids": ",us7000u89g,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 56,
+        "dmin": 3.001,
+        "rms": 1.28,
+        "gap": 121,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.1 - 88 km SE of Shinmachi, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.0788,
+          34.6553,
+          42.351
+        ]
+      },
+      "id": "us7000u89g"
+    },
     {
       "type": "Feature",
       "properties": {
         "mag": 4.5,
         "place": "9 km WNW of Ōzu, Japan",
         "time": 1798077345185,
-        "updated": 1798078679040,
+        "updated": 1798154015130,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u88z",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u88z&format=geojson",
-        "felt": null,
-        "cdi": null,
+        "felt": 1,
+        "cdi": 2,
         "mmi": null,
         "alert": null,
         "status": "reviewed",
@@ -30,7 +110,7 @@
         "code": "7000u88z",
         "ids": ",us7000u88z,",
         "sources": ",us,",
-        "types": ",origin,phase-data,",
+        "types": ",dyfi,origin,phase-data,",
         "nst": 29,
         "dmin": 1.198,
         "rms": 0.91,
@@ -534,8 +614,8 @@
       "properties": {
         "mag": 4.8,
         "place": "Bonin Islands, Japan region",
-        "time": 1797357126042,
-        "updated": 1797358701040,
+        "time": 1797357126068,
+        "updated": 1798145012040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dl",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6dl&format=geojson",
@@ -550,11 +630,11 @@
         "code": "7000u6dl",
         "ids": ",us7000u6dl,",
         "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 104,
-        "dmin": 8.293,
-        "rms": 0.69,
-        "gap": 34,
+        "types": ",moment-tensor,origin,phase-data,",
+        "nst": 117,
+        "dmin": 1.514,
+        "rms": 0.6,
+        "gap": 33,
         "magType": "mww",
         "type": "earthquake",
         "title": "M 4.8 - Bonin Islands, Japan region"
@@ -562,8 +642,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          142.6265,
-          28.5992,
+          142.5725,
+          28.5757,
           10
         ]
       },
@@ -775,7 +855,7 @@
         "mag": 5,
         "place": "Mariana Islands region",
         "time": 1797124554844,
-        "updated": 1798075562070,
+        "updated": 1798161965623,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5xh&format=geojson",
@@ -1168,6 +1248,46 @@
         ]
       },
       "id": "us7000u5i7"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4,
+        "place": "Mariana Islands region",
+        "time": 1796929566292,
+        "updated": 1798129557040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6vg",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6vg&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 246,
+        "net": "us",
+        "code": "7000u6vg",
+        "ids": ",us7000u6vg,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 21,
+        "dmin": 5.731,
+        "rms": 0.49,
+        "gap": 166,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.0 - Mariana Islands region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.8583,
+          21.8864,
+          35
+        ]
+      },
+      "id": "us7000u6vg"
     },
     {
       "type": "Feature",
