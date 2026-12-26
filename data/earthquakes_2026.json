@@ -1,31 +1,111 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798170462000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01T00%3A00%3A00&endtime=2026-12-25T03%3A47%3A42&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
+    "generated": 1798256711000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01T00%3A00%3A00&endtime=2026-12-26T03%3A45%3A11&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
-    "count": 1597
+    "count": 1601
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "23 km SE of Kushima, Japan",
+        "time": 1798250036838,
+        "updated": 1798255455040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8l1",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8l1&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "7000u8l1",
+        "ids": ",us7000u8l1,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 58,
+        "dmin": 0.839,
+        "rms": 0.94,
+        "gap": 129,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 23 km SE of Kushima, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.4107,
+          31.3369,
+          48.744
+        ]
+      },
+      "id": "us7000u8l1"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "117 km NNW of Hirara, Japan",
+        "time": 1798187197205,
+        "updated": 1798189744040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fm",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8fm&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "7000u8fm",
+        "ids": ",us7000u8fm,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 34,
+        "dmin": 1.445,
+        "rms": 0.96,
+        "gap": 97,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 117 km NNW of Hirara, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.7601,
+          25.7479,
+          10
+        ]
+      },
+      "id": "us7000u8fm"
+    },
     {
       "type": "Feature",
       "properties": {
         "mag": 4.8,
         "place": "2 km S of Yamato, Japan",
         "time": 1798153223005,
-        "updated": 1798158372633,
+        "updated": 1798207034809,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8dl",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8dl&format=geojson",
-        "felt": 6,
+        "felt": 14,
         "cdi": 2.7,
         "mmi": null,
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 356,
+        "sig": 358,
         "net": "us",
         "code": "7000u8dl",
         "ids": ",us7000u8dl,",
@@ -415,17 +495,17 @@
         "mag": 7.1,
         "place": "East of Hokkaido, Japan",
         "time": 1797598485853,
-        "updated": 1797817447664,
+        "updated": 1798214845404,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u727&format=geojson",
-        "felt": 44,
+        "felt": 48,
         "cdi": 6.7,
         "mmi": 6.606,
         "alert": "yellow",
         "status": "reviewed",
         "tsunami": 1,
-        "sig": 805,
+        "sig": 808,
         "net": "us",
         "code": "7000u727",
         "ids": ",attq8rv9,us7000u727,usauto7000u727,",
@@ -855,7 +935,7 @@
         "mag": 5,
         "place": "Mariana Islands region",
         "time": 1797124554844,
-        "updated": 1798161965623,
+        "updated": 1798248360682,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5xh&format=geojson",
@@ -1452,10 +1532,50 @@
     {
       "type": "Feature",
       "properties": {
-        "mag": 4.3,
-        "place": "92 km NNW of Hirara, Japan",
-        "time": 1796435725543,
-        "updated": 1796444845040,
+        "mag": 4.7,
+        "place": "43 km NNW of Yonakuni, Japan",
+        "time": 1796438069743,
+        "updated": 1798239326040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuh",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ufuh&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 340,
+        "net": "us",
+        "code": "6000ufuh",
+        "ids": ",us6000ufuh,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 24,
+        "dmin": 0.397,
+        "rms": 0.93,
+        "gap": 83,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.7 - 43 km NNW of Yonakuni, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.7991,
+          24.8164,
+          10
+        ]
+      },
+      "id": "us6000ufuh"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "98 km N of Tarama, Japan",
+        "time": 1796435726470,
+        "updated": 1798179973040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufua",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ufua&format=geojson",
@@ -1465,26 +1585,26 @@
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 284,
+        "sig": 271,
         "net": "us",
         "code": "6000ufua",
         "ids": ",us6000ufua,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 30,
-        "dmin": 1.236,
-        "rms": 0.97,
+        "nst": 44,
+        "dmin": 1.231,
+        "rms": 0.74,
         "gap": 81,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.3 - 92 km NNW of Hirara, Japan"
+        "title": "M 4.2 - 98 km N of Tarama, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          124.8054,
-          25.5043,
-          121.594
+          124.651,
+          25.5546,
+          123.253
         ]
       },
       "id": "us6000ufua"
@@ -8168,6 +8288,46 @@
         ]
       },
       "id": "us6000u4e3"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "154 km SE of Kuril’sk, Russia",
+        "time": 1792064516088,
+        "updated": 1798183270040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u4ct",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u4ct&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "6000u4ct",
+        "ids": ",us6000u4ct,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 29,
+        "dmin": 4.682,
+        "rms": 1.16,
+        "gap": 173,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 154 km SE of Kuril’sk, Russia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149.0945,
+          44.1414,
+          10
+        ]
+      },
+      "id": "us6000u4ct"
     },
     {
       "type": "Feature",
@@ -22615,11 +22775,11 @@
         "mag": 6.8,
         "place": "The 2026 Kumamoto Region, Japan Earthquake",
         "time": 1785223634658,
-        "updated": 1796870443857,
+        "updated": 1798214147566,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tgb9",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000tgb9&format=geojson",
-        "felt": 105,
+        "felt": 110,
         "cdi": 8.7,
         "mmi": 9.231,
         "alert": "red",
