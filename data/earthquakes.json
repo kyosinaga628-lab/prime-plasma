@@ -1,26 +1,66 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798256710000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-12-26T03%3A45%3A09&endtime=2026-12-26T03%3A45%3A09&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
+    "generated": 1798341525000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-12-27T03%3A18%3A44&endtime=2026-12-27T03%3A18%3A44&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
-    "count": 1635
+    "count": 1629
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "50 km NNW of Yonakuni, Japan",
+        "time": 1798256809548,
+        "updated": 1798259268040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8le",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8le&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "us",
+        "code": "7000u8le",
+        "ids": ",us7000u8le,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 21,
+        "dmin": 0.461,
+        "rms": 0.68,
+        "gap": 81,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - 50 km NNW of Yonakuni, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.7819,
+          24.8803,
+          136.391
+        ]
+      },
+      "id": "us7000u8le"
+    },
     {
       "type": "Feature",
       "properties": {
         "mag": 4.6,
         "place": "23 km SE of Kushima, Japan",
         "time": 1798250036838,
-        "updated": 1798255455040,
+        "updated": 1798313984736,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8l1",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8l1&format=geojson",
-        "felt": null,
-        "cdi": null,
+        "felt": 1,
+        "cdi": 1,
         "mmi": null,
         "alert": null,
         "status": "reviewed",
@@ -30,7 +70,7 @@
         "code": "7000u8l1",
         "ids": ",us7000u8l1,",
         "sources": ",us,",
-        "types": ",origin,phase-data,",
+        "types": ",dyfi,origin,phase-data,",
         "nst": 58,
         "dmin": 0.839,
         "rms": 0.94,
@@ -935,7 +975,7 @@
         "mag": 5,
         "place": "Mariana Islands region",
         "time": 1797124554844,
-        "updated": 1798248360682,
+        "updated": 1798334758532,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5xh&format=geojson",
@@ -65128,286 +65168,6 @@
         ]
       },
       "id": "us7000rqlg"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.1,
-        "place": "194 km NE of Kuril’sk, Russia",
-        "time": 1766804081692,
-        "updated": 1775083739040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rql9",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rql9&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 259,
-        "net": "us",
-        "code": "7000rql9",
-        "ids": ",us7000rql9,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 31,
-        "dmin": 5.524,
-        "rms": 0.96,
-        "gap": 104,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.1 - 194 km NE of Kuril’sk, Russia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          149.7086,
-          46.4211,
-          188.916
-        ]
-      },
-      "id": "us7000rql9"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.3,
-        "place": "Bonin Islands, Japan region",
-        "time": 1766797035404,
-        "updated": 1775083739040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rql8",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rql8&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 284,
-        "net": "us",
-        "code": "7000rql8",
-        "ids": ",us7000rql8,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 35,
-        "dmin": 1.508,
-        "rms": 0.95,
-        "gap": 100,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.3 - Bonin Islands, Japan region"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          140.4931,
-          27.1217,
-          209.188
-        ]
-      },
-      "id": "us7000rql8"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.3,
-        "place": "32 km SSE of Kushiro, Japan",
-        "time": 1766795621498,
-        "updated": 1775083742040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rqm3",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rqm3&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 284,
-        "net": "us",
-        "code": "7000rqm3",
-        "ids": ",us7000rqm3,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 19,
-        "dmin": 1.271,
-        "rms": 0.57,
-        "gap": 172,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.3 - 32 km SSE of Kushiro, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.578,
-          42.7277,
-          61.904
-        ]
-      },
-      "id": "us7000rqm3"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.2,
-        "place": "6 km SE of Takahama, Japan",
-        "time": 1766783376451,
-        "updated": 1775083697040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rkxy",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rkxy&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 271,
-        "net": "us",
-        "code": "7000rkxy",
-        "ids": ",us7000rkxy,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 74,
-        "dmin": 1.168,
-        "rms": 0.76,
-        "gap": 75,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.2 - 6 km SE of Takahama, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          135.6043,
-          35.4532,
-          352.615
-        ]
-      },
-      "id": "us7000rkxy"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.7,
-        "place": "Izu Islands, Japan region",
-        "time": 1766745893791,
-        "updated": 1775083695040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rkvl",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rkvl&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": 1,
-        "alert": "green",
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 340,
-        "net": "us",
-        "code": "7000rkvl",
-        "ids": ",us7000rkvl,",
-        "sources": ",us,",
-        "types": ",losspager,origin,phase-data,shakemap,",
-        "nst": 213,
-        "dmin": 3.635,
-        "rms": 0.6,
-        "gap": 47,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.7 - Izu Islands, Japan region"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          138.6988,
-          29.0344,
-          492.848
-        ]
-      },
-      "id": "us7000rkvl"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.5,
-        "place": "Izu Islands, Japan region",
-        "time": 1766741699328,
-        "updated": 1775083737040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rq6j",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rq6j&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 312,
-        "net": "us",
-        "code": "7000rq6j",
-        "ids": ",us7000rq6j,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 24,
-        "dmin": 1.517,
-        "rms": 1.11,
-        "gap": 148,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.5 - Izu Islands, Japan region"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          141.0053,
-          31.9766,
-          10
-        ]
-      },
-      "id": "us7000rq6j"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.3,
-        "place": "Izu Islands, Japan region",
-        "time": 1766736180015,
-        "updated": 1775083694040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rkv9",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rkv9&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 284,
-        "net": "us",
-        "code": "7000rkv9",
-        "ids": ",us7000rkv9,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 89,
-        "dmin": 3.014,
-        "rms": 0.65,
-        "gap": 79,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.3 - Izu Islands, Japan region"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          138.3942,
-          30.3457,
-          427.731
-        ]
-      },
-      "id": "us7000rkv9"
     }
   ],
   "bbox": [

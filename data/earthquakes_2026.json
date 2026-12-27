@@ -1,26 +1,66 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798256711000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01T00%3A00%3A00&endtime=2026-12-26T03%3A45%3A11&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
+    "generated": 1798341526000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01T00%3A00%3A00&endtime=2026-12-27T03%3A18%3A46&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
-    "count": 1601
+    "count": 1602
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "50 km NNW of Yonakuni, Japan",
+        "time": 1798256809548,
+        "updated": 1798259268040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8le",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8le&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "us",
+        "code": "7000u8le",
+        "ids": ",us7000u8le,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 21,
+        "dmin": 0.461,
+        "rms": 0.68,
+        "gap": 81,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - 50 km NNW of Yonakuni, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.7819,
+          24.8803,
+          136.391
+        ]
+      },
+      "id": "us7000u8le"
+    },
     {
       "type": "Feature",
       "properties": {
         "mag": 4.6,
         "place": "23 km SE of Kushima, Japan",
         "time": 1798250036838,
-        "updated": 1798255455040,
+        "updated": 1798313984736,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8l1",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8l1&format=geojson",
-        "felt": null,
-        "cdi": null,
+        "felt": 1,
+        "cdi": 1,
         "mmi": null,
         "alert": null,
         "status": "reviewed",
@@ -30,7 +70,7 @@
         "code": "7000u8l1",
         "ids": ",us7000u8l1,",
         "sources": ",us,",
-        "types": ",origin,phase-data,",
+        "types": ",dyfi,origin,phase-data,",
         "nst": 58,
         "dmin": 0.839,
         "rms": 0.94,
@@ -935,7 +975,7 @@
         "mag": 5,
         "place": "Mariana Islands region",
         "time": 1797124554844,
-        "updated": 1798248360682,
+        "updated": 1798334758532,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5xh&format=geojson",
