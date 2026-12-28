@@ -1,14 +1,54 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798341525000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-12-27T03%3A18%3A44&endtime=2026-12-27T03%3A18%3A44&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
+    "generated": 1798429773000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-12-28T03%3A49%3A33&endtime=2026-12-28T03%3A49%3A33&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
-    "count": 1629
+    "count": 1622
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "250 km E of Kuril’sk, Russia",
+        "time": 1798324290477,
+        "updated": 1798343117040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8qf",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8qf&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "7000u8qf",
+        "ids": ",us7000u8qf,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 41,
+        "dmin": 6.054,
+        "rms": 0.59,
+        "gap": 154,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 250 km E of Kuril’sk, Russia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.0622,
+          45.1512,
+          10
+        ]
+      },
+      "id": "us7000u8qf"
+    },
     {
       "type": "Feature",
       "properties": {
@@ -64848,326 +64888,6 @@
         ]
       },
       "id": "us7000rquv"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 3.8,
-        "place": "84 km ENE of Donggang, Taiwan",
-        "time": 1766876606487,
-        "updated": 1775083703040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rl49",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rl49&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 222,
-        "net": "us",
-        "code": "7000rl49",
-        "ids": ",us7000rl49,",
-        "sources": ",us,",
-        "types": ",moment-tensor,origin,phase-data,",
-        "nst": 23,
-        "dmin": 0.143,
-        "rms": 0.61,
-        "gap": 242,
-        "magType": "mwr",
-        "type": "earthquake",
-        "title": "M 3.8 - 84 km ENE of Donggang, Taiwan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.2113,
-          22.7421,
-          34.246
-        ]
-      },
-      "id": "us7000rl49"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.4,
-        "place": "Izu Islands, Japan region",
-        "time": 1766875678512,
-        "updated": 1775083703040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rl48",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rl48&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 298,
-        "net": "us",
-        "code": "7000rl48",
-        "ids": ",us7000rl48,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 40,
-        "dmin": 2.59,
-        "rms": 0.86,
-        "gap": 146,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.4 - Izu Islands, Japan region"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          142.2399,
-          29.6946,
-          10
-        ]
-      },
-      "id": "us7000rl48"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.9,
-        "place": "Izu Islands, Japan region",
-        "time": 1766857472948,
-        "updated": 1775083702040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rl3f",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rl3f&format=geojson",
-        "felt": 1,
-        "cdi": 0,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 369,
-        "net": "us",
-        "code": "7000rl3f",
-        "ids": ",us7000rl3f,",
-        "sources": ",us,",
-        "types": ",dyfi,origin,phase-data,",
-        "nst": 208,
-        "dmin": 2.542,
-        "rms": 0.41,
-        "gap": 65,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.9 - Izu Islands, Japan region"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          142.1455,
-          29.6473,
-          22.472
-        ]
-      },
-      "id": "us7000rl3f"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.3,
-        "place": "36 km ESE of Yilan, Taiwan",
-        "time": 1766853942674,
-        "updated": 1775083702040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rl3a",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rl3a&format=geojson",
-        "felt": 1,
-        "cdi": 2,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 285,
-        "net": "us",
-        "code": "7000rl3a",
-        "ids": ",us7000rl3a,",
-        "sources": ",us,",
-        "types": ",dyfi,origin,phase-data,",
-        "nst": 61,
-        "dmin": 0.599,
-        "rms": 0.57,
-        "gap": 51,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.3 - 36 km ESE of Yilan, Taiwan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          122.0668,
-          24.5928,
-          62.593
-        ]
-      },
-      "id": "us7000rl3a"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 6.6,
-        "place": "29 km ESE of Yilan, Taiwan",
-        "time": 1766847955388,
-        "updated": 1776386830433,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rl2n",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rl2n&format=geojson",
-        "felt": 439,
-        "cdi": 5.6,
-        "mmi": 6.114,
-        "alert": "green",
-        "status": "reviewed",
-        "tsunami": 1,
-        "sig": 916,
-        "net": "us",
-        "code": "7000rl2n",
-        "ids": ",pt25361000,at00t7xolw,us7000rl2n,usauto7000rl2n,",
-        "sources": ",pt,at,us,usauto,",
-        "types": ",dyfi,ground-failure,impact-link,impact-text,internal-moment-tensor,internal-origin,losspager,moment-tensor,origin,phase-data,shakemap,",
-        "nst": 298,
-        "dmin": 0.568,
-        "rms": 0.76,
-        "gap": 9,
-        "magType": "mww",
-        "type": "earthquake",
-        "title": "M 6.6 - 29 km ESE of Yilan, Taiwan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          122.0354,
-          24.6841,
-          63
-        ]
-      },
-      "id": "us7000rl2n"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.3,
-        "place": "44 km S of Koshima, Japan",
-        "time": 1766828115669,
-        "updated": 1775083740040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rqlh",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rqlh&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 284,
-        "net": "us",
-        "code": "7000rqlh",
-        "ids": ",us7000rqlh,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 27,
-        "dmin": 1.667,
-        "rms": 0.52,
-        "gap": 129,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.3 - 44 km S of Koshima, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          130.6165,
-          29.8426,
-          51.599
-        ]
-      },
-      "id": "us7000rqlh"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.1,
-        "place": "Bonin Islands, Japan region",
-        "time": 1766807922349,
-        "updated": 1775083739040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rqla",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rqla&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 259,
-        "net": "us",
-        "code": "7000rqla",
-        "ids": ",us7000rqla,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 26,
-        "dmin": 2.435,
-        "rms": 0.83,
-        "gap": 87,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.1 - Bonin Islands, Japan region"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.841,
-          28.372,
-          406.266
-        ]
-      },
-      "id": "us7000rqla"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.3,
-        "place": "41 km SSW of Nemuro, Japan",
-        "time": 1766807721066,
-        "updated": 1775083740040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rqlg",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rqlg&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 284,
-        "net": "us",
-        "code": "7000rqlg",
-        "ids": ",us7000rqlg,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 50,
-        "dmin": 1.928,
-        "rms": 0.61,
-        "gap": 134,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.3 - 41 km SSW of Nemuro, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.4249,
-          42.9656,
-          65.812
-        ]
-      },
-      "id": "us7000rqlg"
     }
   ],
   "bbox": [
