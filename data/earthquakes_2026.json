@@ -1,12 +1,12 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798429775000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01T00%3A00%3A00&endtime=2026-12-28T03%3A49%3A34&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
+    "generated": 1798521237000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01T00%3A00%3A00&endtime=2026-12-29T05%3A13%3A56&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
-    "count": 1603
+    "count": 1604
   },
   "features": [
     {
@@ -1015,7 +1015,7 @@
         "mag": 5,
         "place": "Mariana Islands region",
         "time": 1797124554844,
-        "updated": 1798334758532,
+        "updated": 1798507566480,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5xh&format=geojson",
@@ -1772,6 +1772,46 @@
     {
       "type": "Feature",
       "properties": {
+        "mag": 4.1,
+        "place": "104 km E of Miyako, Japan",
+        "time": 1796350283166,
+        "updated": 1798438676040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhi0",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uhi0&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 259,
+        "net": "us",
+        "code": "6000uhi0",
+        "ids": ",us6000uhi0,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 18,
+        "dmin": 1.961,
+        "rms": 0.6,
+        "gap": 153,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.1 - 104 km E of Miyako, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.1611,
+          39.6661,
+          30.945
+        ]
+      },
+      "id": "us6000uhi0"
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "mag": 4.9,
         "place": "Mariana Islands region",
         "time": 1796288081784,
@@ -1893,9 +1933,9 @@
       "type": "Feature",
       "properties": {
         "mag": 4.4,
-        "place": "0 km SSE of Honmachi, Japan",
-        "time": 1796270508513,
-        "updated": 1796315242268,
+        "place": "0 km NNE of Honmachi, Japan",
+        "time": 1796270508377,
+        "updated": 1798433047040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf98",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uf98&format=geojson",
@@ -1911,19 +1951,19 @@
         "ids": ",us6000uf98,",
         "sources": ",us,",
         "types": ",dyfi,moment-tensor,origin,phase-data,",
-        "nst": 36,
-        "dmin": 0.995,
-        "rms": 1.04,
-        "gap": 110,
+        "nst": 57,
+        "dmin": 0.657,
+        "rms": 0.57,
+        "gap": 109,
         "magType": "mwr",
         "type": "earthquake",
-        "title": "M 4.4 - 0 km SSE of Honmachi, Japan"
+        "title": "M 4.4 - 0 km NNE of Honmachi, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          130.6009,
-          32.4991,
+          130.6029,
+          32.5093,
           10
         ]
       },
@@ -10092,10 +10132,10 @@
     {
       "type": "Feature",
       "properties": {
-        "mag": 4.6,
+        "mag": 4.5,
         "place": "Volcano Islands, Japan region",
-        "time": 1791275355218,
-        "updated": 1794924051040,
+        "time": 1791275350920,
+        "updated": 1798497805040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u2h3",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u2h3&format=geojson",
@@ -10105,26 +10145,26 @@
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 326,
+        "sig": 312,
         "net": "us",
         "code": "6000u2h3",
         "ids": ",us6000u2h3,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 25,
-        "dmin": 14.253,
-        "rms": 0.89,
+        "nst": 26,
+        "dmin": 14.216,
+        "rms": 0.79,
         "gap": 149,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.6 - Volcano Islands, Japan region"
+        "title": "M 4.5 - Volcano Islands, Japan region"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          144.3182,
-          22.7896,
-          35
+          144.1343,
+          22.7025,
+          10
         ]
       },
       "id": "us6000u2h3"
