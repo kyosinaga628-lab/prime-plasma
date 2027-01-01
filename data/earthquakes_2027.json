@@ -1,0 +1,12 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "generated": 1798777961000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2027-01-01T00%3A00%3A00&endtime=2027-01-01T04%3A32%3A41&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
+    "title": "USGS Earthquakes",
+    "status": 200,
+    "api": "2.9.0",
+    "count": 0
+  },
+  "features": []
+}
