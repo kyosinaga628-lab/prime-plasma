@@ -1013,3 +1013,33 @@ input[type=range]::-webkit-slider-thumb {
         display: none;
     }
 }
+
+/* Keep the legend clear of the clock and the speed buttons on phones and tablets */
+@media (max-width: 480px) {
+    .legend-overlay {
+        bottom: 118px;
+    }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+    .legend-overlay {
+        bottom: 128px;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 940px) {
+    .legend-overlay {
+        bottom: 150px;
+    }
+}
+
+/* The slider track is white, which disappears on the light panel over light tiles */
+input[type=range]::-webkit-slider-runnable-track {
+    background: rgba(0, 0, 0, 0.16);
+}
+
+input[type=range]::-moz-range-track {
+    height: 4px;
+    border-radius: 2px;
+    background: rgba(0, 0, 0, 0.16);
+}

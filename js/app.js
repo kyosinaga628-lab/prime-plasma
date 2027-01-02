@@ -153,7 +153,8 @@ document.addEventListener('DOMContentLoaded', () => {
     function formatDateTime(timestamp) {
         const d = new Date(timestamp);
         return {
-            date: d.toISOString().split('T')[0],
+            // 下の時刻と同じく現地の日付にする (toISOString は UTC の日付になる)
+            date: [d.getFullYear(), d.getMonth() + 1, d.getDate()].map(n => String(n).padStart(2, '0')).join('-'),
             time: d.toTimeString().split(' ')[0].substring(0, 5)
         };
     }
@@ -242,8 +243,7 @@ document.addEventListener('DOMContentLoaded', () => {
     function loadYear(year) {
         state.currentYear = year;
         state.isPlaying = false;
-        // Set playback speed: 1.0 for 1month (same as normal)
-        state.playbackSpeed = 1.0; // Always normal speed
+        setSpeed(1); // 期間を替えたら標準の速度に戻す
         updateControls();
 
         // Clear existing markers
@@ -328,7 +328,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             // Speed button listeners
             els.speedBtns.forEach(btn => {
-                btn.addEventListener('click', handleSpeedChange);
+                btn.addEventListener('click', () => setSpeed(parseFloat(btn.dataset.speed)));
             });
 
             // Start animation loop
@@ -364,16 +364,12 @@ document.addEventListener('DOMContentLoaded', () => {
         renderMapState();
     }
 
-    function handleSpeedChange(e) {
-        const btn = e.target;
-        const speed = parseFloat(btn.dataset.speed);
-
-        // Update state
+    // 選択中のボタンの表示と実際の再生速度をそろえる
+    function setSpeed(speed) {
         state.playbackSpeed = speed;
-
-        // Update button appearance
-        els.speedBtns.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
+        els.speedBtns.forEach(btn => {
+            btn.classList.toggle('active', parseFloat(btn.dataset.speed) === speed);
+        });
     }
 
     // ====== ANIMATION ======
