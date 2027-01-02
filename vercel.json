@@ -1,5 +1,17 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://enepen.vercel.app/seismic-jp",
+      "permanent": false
+    },
+    {
+      "source": "/index.html",
+      "destination": "https://enepen.vercel.app/seismic-jp",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     {
       "source": "/seismic-jp",
