@@ -1,14 +1,54 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798777961000,
-    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-01T04%3A32%3A40&endtime=2027-01-01T04%3A32%3A40&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
+    "generated": 1798862337000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-01-02T03%3A58%3A57&endtime=2027-01-02T03%3A58%3A57&minlatitude=20&maxlatitude=50&minlongitude=120&maxlongitude=155&minmagnitude=2.5&orderby=time",
     "title": "USGS Earthquakes",
     "status": 200,
     "api": "2.9.0",
-    "count": 1614
+    "count": 1613
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4,
+        "place": "63 km SW of Yonakuni, Japan",
+        "time": 1798836570637,
+        "updated": 1798837236040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t3",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9t3&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 246,
+        "net": "us",
+        "code": "7000u9t3",
+        "ids": ",us7000u9t3,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 31,
+        "dmin": 0.578,
+        "rms": 0.72,
+        "gap": 69,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.0 - 63 km SW of Yonakuni, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.5021,
+          24.1207,
+          42.34
+        ]
+      },
+      "id": "us7000u9t3"
+    },
     {
       "type": "Feature",
       "properties": {
@@ -1133,9 +1173,9 @@
       "type": "Feature",
       "properties": {
         "mag": 4.7,
-        "place": "19 km WNW of Ōtsuchi, Japan",
-        "time": 1797180835190,
-        "updated": 1797182433040,
+        "place": "15 km WNW of Ōtsuchi, Japan",
+        "time": 1797180836107,
+        "updated": 1798840416040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u611",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u611&format=geojson",
@@ -1151,20 +1191,20 @@
         "ids": ",us7000u611,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 52,
-        "dmin": 1.419,
-        "rms": 0.84,
-        "gap": 134,
+        "nst": 57,
+        "dmin": 1.448,
+        "rms": 0.77,
+        "gap": 126,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.7 - 19 km WNW of Ōtsuchi, Japan"
+        "title": "M 4.7 - 15 km WNW of Ōtsuchi, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          141.7133,
-          39.4607,
-          66.052
+          141.7383,
+          39.4368,
+          76.443
         ]
       },
       "id": "us7000u611"
@@ -6973,9 +7013,9 @@
       "type": "Feature",
       "properties": {
         "mag": 4.5,
-        "place": "57 km SSW of Miyakojima, Japan",
-        "time": 1793174013497,
-        "updated": 1796310474040,
+        "place": "63 km SE of Tarama, Japan",
+        "time": 1793174013301,
+        "updated": 1798812783040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ttms",
         "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000ttms&format=geojson",
@@ -6991,19 +7031,19 @@
         "ids": ",us7000ttms,",
         "sources": ",us,",
         "types": ",origin,phase-data,",
-        "nst": 60,
-        "dmin": 1.936,
-        "rms": 1.54,
+        "nst": 58,
+        "dmin": 1.906,
+        "rms": 1.05,
         "gap": 123,
         "magType": "mb",
         "type": "earthquake",
-        "title": "M 4.5 - 57 km SSW of Miyakojima, Japan"
+        "title": "M 4.5 - 63 km SE of Tarama, Japan"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          125.1253,
-          24.2968,
+          125.082,
+          24.217,
           35
         ]
       },
@@ -64488,86 +64528,6 @@
         ]
       },
       "id": "us7000rrf8"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.2,
-        "place": "13 km SW of Wassamu, Japan",
-        "time": 1767282970776,
-        "updated": 1775599909040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rlxx",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rlxx&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 271,
-        "net": "us",
-        "code": "7000rlxx",
-        "ids": ",us7000rlxx,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 53,
-        "dmin": 0.277,
-        "rms": 0.82,
-        "gap": 111,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.2 - 13 km SW of Wassamu, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          142.2978,
-          43.9415,
-          190.084
-        ]
-      },
-      "id": "us7000rlxx"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.3,
-        "place": "109 km E of Miyako, Japan",
-        "time": 1767271583890,
-        "updated": 1775599919040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000rrdp",
-        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000rrdp&format=geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 284,
-        "net": "us",
-        "code": "7000rrdp",
-        "ids": ",us7000rrdp,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 25,
-        "dmin": 1.98,
-        "rms": 0.51,
-        "gap": 139,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.3 - 109 km E of Miyako, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          143.2198,
-          39.6934,
-          44.371
-        ]
-      },
-      "id": "us7000rrdp"
     }
   ],
   "bbox": [
