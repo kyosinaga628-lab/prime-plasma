@@ -4,6 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 入口のサイトの /seismic-jp で開くための基準。手元(localhost)では外し、古い写し(GitHub Pages)からは正しい住所へ移る -->
+    <base href="/seismic-jp/">
+    <script>
+        if (location.hostname.endsWith('.github.io')) location.replace('https://prime-plasma.vercel.app/');
+        else if (/^(localhost|127\.)/.test(location.hostname)) document.querySelector('base').remove();
+    </script>
     <title>SEISMIC JP - 日本の地震可視化マップ | 毎日更新の地震データ</title>
 
     <!-- SEO Meta Tags -->
@@ -12,11 +18,10 @@
     <meta name="keywords" content="地震, 日本, 地震マップ, 地震可視化, earthquake, Japan, USGS, 地震データ, 地震情報, 地震履歴, マグニチュード">
     <meta name="author" content="SEISMIC JP">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://prime-plasma.vercel.app/">
+    <link rel="canonical" href="/seismic-jp">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://prime-plasma.vercel.app/">
     <meta property="og:title" content="SEISMIC JP - 日本の地震可視化マップ">
     <meta property="og:description" content="日本周辺で発生した地震を地図上で可視化。毎日更新される過去1年間の地震データをアニメーションで表示し、マグニチュード別に色分け。">
     <meta property="og:image" content="https://prime-plasma.vercel.app/images/og-image.png?v=20261011">
@@ -28,7 +33,6 @@
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:url" content="https://prime-plasma.vercel.app/">
     <meta name="twitter:title" content="SEISMIC JP - 日本の地震可視化マップ">
     <meta name="twitter:description" content="日本周辺で発生した地震を地図上で可視化。毎日更新される過去1年間の地震データをアニメーションで表示。">
     <meta name="twitter:image" content="https://prime-plasma.vercel.app/images/og-image.png?v=20261011">
@@ -51,7 +55,6 @@
         "name": "SEISMIC JP",
         "alternateName": "日本地震可視化マップ",
         "description": "日本周辺で発生した地震を地図上でアニメーション表示するインタラクティブな地図アプリケーション",
-        "url": "https://prime-plasma.vercel.app/",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Web Browser",
         "offers": {
